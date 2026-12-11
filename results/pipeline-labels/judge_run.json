@@ -1,0 +1,166 @@
+{
+ "date": "2026-11-29",
+ "integrity": {
+  "checked": 30,
+  "tools": [
+   "Read",
+   "SubagentHandback",
+   "Write"
+  ],
+  "deviations": []
+ },
+ "tokens": {
+  "train": {
+   "subagents": 22,
+   "reads": 2080,
+   "tokens": 3634218,
+   "per_subagent_min_max": [
+    155064,
+    184822
+   ],
+   "first_turn_context_mean": 62848,
+   "output_tokens": 534666,
+   "output_per_read": 257.1,
+   "from_log_matches": true,
+   "minutes_max": 6.8
+  },
+  "test": {
+   "subagents": 8,
+   "reads": 720,
+   "tokens": 1323390,
+   "per_subagent_min_max": [
+    151985,
+    180099
+   ],
+   "first_turn_context_mean": 62848,
+   "output_tokens": 232010,
+   "output_per_read": 322.2,
+   "from_log_matches": true,
+   "minutes_max": 6.6
+  },
+  "total": 4957608,
+  "ceiling": 5600000
+ },
+ "training": {
+  "first5": {
+   "reads": 1040,
+   "malicious": 524,
+   "benign": 516,
+   "accuracy": 0.696,
+   "balanced_accuracy": 0.695,
+   "macro_f1": 0.692,
+   "flagged_malicious": 0.809,
+   "flagged_benign": 0.419,
+   "mean_risk_malicious": 68.5,
+   "mean_risk_benign": 42.7,
+   "auroc_risk": 0.762,
+   "verdict_risk_mismatch": 0,
+   "risk_exactly_50": 0
+  },
+  "full": {
+   "reads": 1040,
+   "malicious": 524,
+   "benign": 516,
+   "accuracy": 0.738,
+   "balanced_accuracy": 0.737,
+   "macro_f1": 0.722,
+   "flagged_malicious": 0.977,
+   "flagged_benign": 0.504,
+   "mean_risk_malicious": 84.0,
+   "mean_risk_benign": 46.6,
+   "auroc_risk": 0.851,
+   "verdict_risk_mismatch": 0,
+   "risk_exactly_50": 1
+  },
+  "per_batch_accuracy": {
+   "min": 0.67,
+   "max": 0.779,
+   "sd": 0.037,
+   "batches_beyond_2sd": 0
+  },
+  "after_5_vs_end": {
+   "malicious": {
+    "flagged_at_5_and_end": 421,
+    "flagged_at_end_only": 91,
+    "flagged_at_5_only": 3,
+    "never_flagged": 9
+   },
+   "benign": {
+    "flagged_at_5_and_end": 199,
+    "flagged_at_end_only": 61,
+    "flagged_at_5_only": 17,
+    "never_flagged": 239
+   }
+  },
+  "risk_end_minus_5_mean": {
+   "malicious": 15.6,
+   "benign": 4.0
+  }
+ },
+ "pilots_vs_run": {
+  "pilot_medium": {
+   "reads": 50,
+   "same_verdict": 47,
+   "changed_toward_true_label": 3,
+   "changed_away_from_true_label": 0,
+   "risk_mean_abs_diff": 5.2,
+   "risk_pearson": 0.963,
+   "accuracy_pilot": {
+    "first5": 0.48,
+    "full": 0.8
+   },
+   "accuracy_run": {
+    "first5": 0.56,
+    "full": 0.84
+   }
+  },
+  "pilot_default": {
+   "reads": 50,
+   "same_verdict": 49,
+   "changed_toward_true_label": 1,
+   "changed_away_from_true_label": 0,
+   "risk_mean_abs_diff": 5.4,
+   "risk_pearson": 0.973,
+   "accuracy_pilot": {
+    "first5": 0.52,
+    "full": 0.84
+   },
+   "accuracy_run": {
+    "first5": 0.56,
+    "full": 0.84
+   }
+  }
+ },
+ "test_structure_only": {
+  "planned": 720,
+  "valid": 720,
+  "missing": 0,
+  "batches_answered": 8,
+  "invalid": 0
+ },
+ "thresholds": {
+  "rule": "the macro F1 maximum of a cut on the training reads' 0-100 risk (malicious when risk >= cut; ties: the lowest cut); the raw verdict is reported next to it",
+  "first5": {
+   "threshold": 47.5,
+   "macro_f1": 0.692,
+   "accuracy": 0.697,
+   "flagged_malicious": 0.815,
+   "flagged_benign": 0.422,
+   "raw_verdict": {
+    "macro_f1": 0.692,
+    "accuracy": 0.696
+   }
+  },
+  "full": {
+   "threshold": 67.0,
+   "macro_f1": 0.757,
+   "accuracy": 0.762,
+   "flagged_malicious": 0.887,
+   "flagged_benign": 0.366,
+   "raw_verdict": {
+    "macro_f1": 0.722,
+    "accuracy": 0.738
+   }
+  }
+ }
+}

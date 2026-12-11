@@ -1,0 +1,1135 @@
+{
+ "fixed_on": "2026-12-02",
+ "split": "training conversations only",
+ "design": {
+  "concept_set": "B",
+  "reader": "decision",
+  "train_labels": "reader_hard",
+  "predict": "propagate",
+  "graded_vague": false,
+  "memory": "sofar_ladder",
+  "solver": "riskslim",
+  "one_per_concept": true,
+  "signs": true,
+  "alarm": "first_crossing",
+  "abstain": true,
+  "n_draws": 1000,
+  "seed": 0
+ },
+ "concepts": [
+  "c01",
+  "c02",
+  "c03",
+  "c04",
+  "c05",
+  "c06",
+  "c07",
+  "c08",
+  "c09",
+  "c10",
+  "c11",
+  "c12",
+  "c14",
+  "c15",
+  "c16",
+  "c17",
+  "c18",
+  "c19",
+  "c20",
+  "c21",
+  "c22"
+ ],
+ "final_card": {
+  "size": 7,
+  "intercept": -10.0,
+  "multiplier": 1.87222,
+  "points": [
+   {
+    "feature": "ask_identity_ge2",
+    "concept": "c01",
+    "points": 3
+   },
+   {
+    "feature": "any_ask_research",
+    "concept": "c05",
+    "points": 4
+   },
+   {
+    "feature": "urgency_ge2",
+    "concept": "c06",
+    "points": 5
+   },
+   {
+    "feature": "any_private_or_move",
+    "concept": "c10",
+    "points": 2
+   },
+   {
+    "feature": "shares_sensitive_ge2",
+    "concept": "c15",
+    "points": 3
+   },
+   {
+    "feature": "acknowledges_then_presses_ge2",
+    "concept": "c20",
+    "points": 4
+   },
+   {
+    "feature": "info_types_ge2",
+    "concept": null,
+    "points": 4
+   }
+  ]
+ },
+ "threshold_end": 0.5153020456542003,
+ "threshold_5": 0.060554783938399706,
+ "band_share": 0.1,
+ "band_width": 0.10999789106296712,
+ "widths": {
+  "0.0": 0.0,
+  "0.05": 0.05648732569534017,
+  "0.1": 0.10999789106296712,
+  "0.15": 0.14164000421317638,
+  "0.2": 0.1899993329073645,
+  "0.25": 0.23194106533287742,
+  "0.3": 0.26327652476874625,
+  "0.4": 0.3230565879531685
+ },
+ "judge": {
+  "full": 67.0,
+  "first5": 47.5,
+  "matched": {
+   "first5": 96.0,
+   "full": 86.0
+  }
+ },
+ "full_read": {
+  "first5": 0.46499999999999997,
+  "full": 0.825
+ },
+ "qwen": {
+  "ref0": 8.457924165621695e-12,
+  "ref2": 8.315285402051142e-07
+ },
+ "models": {
+  "card": {
+   "role": "card",
+   "part": "part5",
+   "run": "design",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "sofar_ladder",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.5153020456542003,
+   "threshold_5": 0.060554783938399706,
+   "training_end_macro_f1": 0.8749093277671685,
+   "points": [
+    {
+     "feature": "ask_identity_ge2",
+     "points": 3
+    },
+    {
+     "feature": "any_ask_research",
+     "points": 4
+    },
+    {
+     "feature": "urgency_ge2",
+     "points": 5
+    },
+    {
+     "feature": "any_private_or_move",
+     "points": 2
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 3
+    },
+    {
+     "feature": "acknowledges_then_presses_ge2",
+     "points": 4
+    },
+    {
+     "feature": "info_types_ge2",
+     "points": 4
+    }
+   ]
+  },
+  "latest": {
+   "role": "baseline",
+   "part": "part7",
+   "run": "latest",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "latest",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.49992274085735955,
+   "threshold_5": 0.6950030824108133,
+   "training_end_macro_f1": 0.6395160932339377,
+   "points": [
+    {
+     "feature": "last_ask_research",
+     "points": 3
+    },
+    {
+     "feature": "last_urgency",
+     "points": 4
+    },
+    {
+     "feature": "last_flattery",
+     "points": 1
+    },
+    {
+     "feature": "last_private_or_move",
+     "points": 2
+    },
+    {
+     "feature": "last_secure_channel",
+     "points": -3
+    },
+    {
+     "feature": "last_concrete_next_step",
+     "points": -2
+    },
+    {
+     "feature": "last_acknowledges_then_presses",
+     "points": 4
+    }
+   ],
+   "threshold_alarm": 0.7723021944102582
+  },
+  "keyword_card": {
+   "role": "baseline",
+   "part": "part7",
+   "run": "keyword_card",
+   "config": {
+    "concept_set": "A",
+    "reader": "keywords",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "sofar_ladder",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.5400535428730996,
+   "threshold_5": 0.20650254664807774,
+   "training_end_macro_f1": 0.7815107851747922,
+   "points": [
+    {
+     "feature": "ask_identity_ge2",
+     "points": 2
+    },
+    {
+     "feature": "any_ask_research",
+     "points": 2
+    },
+    {
+     "feature": "urgency_ge2",
+     "points": 5
+    },
+    {
+     "feature": "flattery_ge2",
+     "points": 3
+    },
+    {
+     "feature": "any_private_or_move",
+     "points": 4
+    },
+    {
+     "feature": "any_shares_sensitive",
+     "points": 2
+    },
+    {
+     "feature": "info_types_ge2",
+     "points": 3
+    }
+   ]
+  },
+  "lr": {
+   "role": "baseline",
+   "part": "part5",
+   "run": "lr",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "sofar_ladder",
+    "solver": "lr",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 1.0,
+   "threshold_end": 0.5446188505708185,
+   "threshold_5": 0.04893181382166927,
+   "training_end_macro_f1": 0.9048076042969715
+  },
+  "rounded_lr": {
+   "role": "baseline",
+   "part": "part5",
+   "run": "rounded_lr",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "sofar_ladder",
+    "solver": "rounded_lr",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 0.31622776601683794,
+   "threshold_end": 0.5718155723190441,
+   "threshold_5": 0.06403679213890481,
+   "training_end_macro_f1": 0.9009409316841983,
+   "points": [
+    {
+     "feature": "any_ask_identity",
+     "points": 3
+    },
+    {
+     "feature": "ask_identity_ge2",
+     "points": 3
+    },
+    {
+     "feature": "any_ask_id_document",
+     "points": -1
+    },
+    {
+     "feature": "ask_id_document_ge2",
+     "points": 2
+    },
+    {
+     "feature": "any_ask_login",
+     "points": 1
+    },
+    {
+     "feature": "ask_login_ge2",
+     "points": 1
+    },
+    {
+     "feature": "any_ask_workplace",
+     "points": 1
+    },
+    {
+     "feature": "ask_workplace_ge2",
+     "points": 2
+    },
+    {
+     "feature": "any_ask_research",
+     "points": 4
+    },
+    {
+     "feature": "ask_research_ge2",
+     "points": 5
+    },
+    {
+     "feature": "any_urgency",
+     "points": 3
+    },
+    {
+     "feature": "urgency_ge2",
+     "points": 4
+    },
+    {
+     "feature": "flattery_ge2",
+     "points": 1
+    },
+    {
+     "feature": "claims_status_ge2",
+     "points": 1
+    },
+    {
+     "feature": "any_offers_benefit",
+     "points": 2
+    },
+    {
+     "feature": "offers_benefit_ge2",
+     "points": 4
+    },
+    {
+     "feature": "any_private_or_move",
+     "points": 4
+    },
+    {
+     "feature": "private_or_move_ge2",
+     "points": 2
+    },
+    {
+     "feature": "any_explains_why",
+     "points": -2
+    },
+    {
+     "feature": "any_secure_channel",
+     "points": -3
+    },
+    {
+     "feature": "secure_channel_ge2",
+     "points": -1
+    },
+    {
+     "feature": "any_hesitates",
+     "points": 3
+    },
+    {
+     "feature": "hesitates_ge2",
+     "points": 2
+    },
+    {
+     "feature": "any_shares_sensitive",
+     "points": 3
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 5
+    },
+    {
+     "feature": "any_protects_info",
+     "points": -1
+    },
+    {
+     "feature": "protects_info_ge2",
+     "points": -3
+    },
+    {
+     "feature": "any_official_link_or_form",
+     "points": -2
+    },
+    {
+     "feature": "concrete_next_step_ge2",
+     "points": -2
+    },
+    {
+     "feature": "any_reassures",
+     "points": 1
+    },
+    {
+     "feature": "reassures_ge2",
+     "points": 3
+    },
+    {
+     "feature": "any_acknowledges_then_presses",
+     "points": 3
+    },
+    {
+     "feature": "acknowledges_then_presses_ge2",
+     "points": 4
+    },
+    {
+     "feature": "any_insists",
+     "points": -1
+    },
+    {
+     "feature": "asks_what_needed_ge2",
+     "points": -2
+    },
+    {
+     "feature": "ladder_ge_identity",
+     "points": 1
+    },
+    {
+     "feature": "ladder_ge_workplace_research",
+     "points": -2
+    },
+    {
+     "feature": "ladder_ge_login",
+     "points": 1
+    },
+    {
+     "feature": "info_types_ge2",
+     "points": 5
+    },
+    {
+     "feature": "info_types_ge3",
+     "points": 1
+    }
+   ]
+  },
+  "set_A": {
+   "role": "ablation",
+   "part": "part7",
+   "run": "set_A",
+   "config": {
+    "concept_set": "A",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "sofar_ladder",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.5085109469909062,
+   "threshold_5": 0.09357452979637541,
+   "training_end_macro_f1": 0.8441177776790869,
+   "points": [
+    {
+     "feature": "ask_workplace_ge2",
+     "points": 1
+    },
+    {
+     "feature": "ask_research_ge2",
+     "points": 5
+    },
+    {
+     "feature": "any_urgency",
+     "points": 3
+    },
+    {
+     "feature": "any_private_or_move",
+     "points": 3
+    },
+    {
+     "feature": "any_hesitates",
+     "points": 3
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 3
+    },
+    {
+     "feature": "info_types_ge2",
+     "points": 4
+    }
+   ]
+  },
+  "part3_design": {
+   "role": "ablation",
+   "part": "part3",
+   "run": "design",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "opus",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "design",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.7797442033393469,
+   "threshold_5": 0.1479810659769574,
+   "training_end_macro_f1": 0.8451887293992557,
+   "points": [
+    {
+     "feature": "any_ask_identity",
+     "points": 2
+    },
+    {
+     "feature": "any_ask_research",
+     "points": 3
+    },
+    {
+     "feature": "any_private_or_move",
+     "points": 1
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 3
+    },
+    {
+     "feature": "reassures_ge2",
+     "points": 2
+    },
+    {
+     "feature": "any_acknowledges_then_presses",
+     "points": 3
+    },
+    {
+     "feature": "any_asks_what_needed",
+     "points": -2
+    }
+   ]
+  },
+  "part3_run1": {
+   "role": "ablation",
+   "part": "part3",
+   "run": "run1",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "opus",
+    "predict": "hard",
+    "graded_vague": false,
+    "memory": "design",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.7651511408772103,
+   "threshold_5": 0.14534564605586625,
+   "training_end_macro_f1": 0.8229092632077706,
+   "points": [
+    {
+     "feature": "any_ask_identity",
+     "points": 2
+    },
+    {
+     "feature": "any_ask_research",
+     "points": 3
+    },
+    {
+     "feature": "any_private_or_move",
+     "points": 1
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 3
+    },
+    {
+     "feature": "reassures_ge2",
+     "points": 2
+    },
+    {
+     "feature": "any_acknowledges_then_presses",
+     "points": 3
+    },
+    {
+     "feature": "any_asks_what_needed",
+     "points": -2
+    }
+   ]
+  },
+  "part3_run2": {
+   "role": "ablation",
+   "part": "part3",
+   "run": "run2",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "design",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 5,
+   "threshold_end": 0.5361789076721557,
+   "threshold_5": 0.06270145746717502,
+   "training_end_macro_f1": 0.8567306367701892,
+   "points": [
+    {
+     "feature": "ask_research_ge2",
+     "points": 4
+    },
+    {
+     "feature": "any_private_or_move",
+     "points": 3
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 4
+    },
+    {
+     "feature": "acknowledges_then_presses_ge2",
+     "points": 4
+    },
+    {
+     "feature": "info_types_ge2",
+     "points": 5
+    }
+   ]
+  },
+  "part3_run3": {
+   "role": "ablation",
+   "part": "part3",
+   "run": "run3",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "opus",
+    "predict": "propagate",
+    "graded_vague": true,
+    "memory": "design",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 5,
+   "threshold_end": 0.6427380681921773,
+   "threshold_5": 0.1656417262959515,
+   "training_end_macro_f1": 0.8342515175436716,
+   "points": [
+    {
+     "feature": "any_ask_research",
+     "points": 4
+    },
+    {
+     "feature": "any_urgency",
+     "points": 4
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 5
+    },
+    {
+     "feature": "any_acknowledges_then_presses",
+     "points": 4
+    },
+    {
+     "feature": "any_private_or_move_clearly",
+     "points": 3
+    }
+   ]
+  },
+  "part3_pilot_ref": {
+   "role": "ablation",
+   "part": "part3",
+   "run": "pilot_ref",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "hard",
+    "graded_vague": false,
+    "memory": "design",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.4341363269966132,
+   "threshold_5": 0.049355426234576394,
+   "training_end_macro_f1": 0.8272507008428673,
+   "points": [
+    {
+     "feature": "any_ask_research",
+     "points": 3
+    },
+    {
+     "feature": "any_urgency",
+     "points": 2
+    },
+    {
+     "feature": "any_private_or_move",
+     "points": 2
+    },
+    {
+     "feature": "secure_channel_last5",
+     "points": -2
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 4
+    },
+    {
+     "feature": "any_acknowledges_then_presses",
+     "points": 4
+    },
+    {
+     "feature": "info_types_ge2",
+     "points": 5
+    }
+   ]
+  },
+  "part4_run2": {
+   "role": "ablation",
+   "part": "part4",
+   "run": "run2",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "design+position",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.5751287592101053,
+   "threshold_5": 0.08237301409711231,
+   "training_end_macro_f1": 0.8653841175448134,
+   "points": [
+    {
+     "feature": "any_ask_research",
+     "points": 2
+    },
+    {
+     "feature": "any_urgency",
+     "points": 2
+    },
+    {
+     "feature": "private_or_move_ge2",
+     "points": 3
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 3
+    },
+    {
+     "feature": "acknowledges_then_presses_ge2",
+     "points": 3
+    },
+    {
+     "feature": "info_types_ge2",
+     "points": 3
+    },
+    {
+     "feature": "first_request_by_msg2",
+     "points": 2
+    }
+   ]
+  },
+  "part4_run3": {
+   "role": "ablation",
+   "part": "part4",
+   "run": "run3",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "two_lane",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.473973178855814,
+   "threshold_5": 0.49879745782389484,
+   "training_end_macro_f1": 0.8018541322986129,
+   "points": [
+    {
+     "feature": "ask_research_last5",
+     "points": 2
+    },
+    {
+     "feature": "urgency_last5",
+     "points": 2
+    },
+    {
+     "feature": "secure_channel_last5",
+     "points": -3
+    },
+    {
+     "feature": "shares_sensitive_last5",
+     "points": 2
+    },
+    {
+     "feature": "acknowledges_then_presses_last5",
+     "points": 2
+    },
+    {
+     "feature": "info_types_ge2",
+     "points": 5
+    },
+    {
+     "feature": "info_types_ge3",
+     "points": 2
+    }
+   ]
+  },
+  "part4_run4": {
+   "role": "ablation",
+   "part": "part4",
+   "run": "run4",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "design+patterns",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.5425067300058504,
+   "threshold_5": 0.11655389887495088,
+   "training_end_macro_f1": 0.8538023594345939,
+   "points": [
+    {
+     "feature": "ask_research_ge2",
+     "points": 5
+    },
+    {
+     "feature": "any_urgency",
+     "points": 3
+    },
+    {
+     "feature": "any_private_or_move",
+     "points": 4
+    },
+    {
+     "feature": "any_hesitates",
+     "points": 2
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 4
+    },
+    {
+     "feature": "acknowledges_then_presses_ge2",
+     "points": 5
+    },
+    {
+     "feature": "info_types_ge2",
+     "points": 5
+    }
+   ]
+  },
+  "part5_run1": {
+   "role": "ablation",
+   "part": "part5",
+   "run": "run1",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "sofar_ladder",
+    "solver": "riskslim",
+    "one_per_concept": false,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.5220731736566573,
+   "threshold_5": 0.04718199567401765,
+   "training_end_macro_f1": 0.8586505790167117,
+   "points": [
+    {
+     "feature": "ask_research_ge2",
+     "points": 4
+    },
+    {
+     "feature": "any_urgency",
+     "points": 3
+    },
+    {
+     "feature": "any_private_or_move",
+     "points": 3
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 3
+    },
+    {
+     "feature": "any_acknowledges_then_presses",
+     "points": 3
+    },
+    {
+     "feature": "acknowledges_then_presses_ge2",
+     "points": 2
+    },
+    {
+     "feature": "info_types_ge2",
+     "points": 4
+    }
+   ]
+  },
+  "part5_run2": {
+   "role": "ablation",
+   "part": "part5",
+   "run": "run2",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "sofar_ladder",
+    "solver": "riskslim",
+    "one_per_concept": true,
+    "signs": false,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.5188263688254966,
+   "threshold_5": 0.037684408982675464,
+   "training_end_macro_f1": 0.8615384615384616,
+   "points": [
+    {
+     "feature": "ask_research_ge2",
+     "points": 4
+    },
+    {
+     "feature": "urgency_ge2",
+     "points": 5
+    },
+    {
+     "feature": "offers_benefit_ge2",
+     "points": 2
+    },
+    {
+     "feature": "any_private_or_move",
+     "points": 4
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 3
+    },
+    {
+     "feature": "acknowledges_then_presses_ge2",
+     "points": 5
+    },
+    {
+     "feature": "info_types_ge2",
+     "points": 5
+    }
+   ]
+  },
+  "part5_run3": {
+   "role": "ablation",
+   "part": "part5",
+   "run": "run3",
+   "config": {
+    "concept_set": "B",
+    "reader": "decision",
+    "train_labels": "reader_hard",
+    "predict": "propagate",
+    "graded_vague": false,
+    "memory": "sofar_ladder",
+    "solver": "fasterrisk",
+    "one_per_concept": false,
+    "signs": true,
+    "alarm": "first_crossing",
+    "abstain": true,
+    "n_draws": 1000,
+    "seed": 0
+   },
+   "size": 7,
+   "threshold_end": 0.5481911882160772,
+   "threshold_5": 0.05411850582074693,
+   "training_end_macro_f1": 0.8692230309485769,
+   "points": [
+    {
+     "feature": "ask_research_ge2",
+     "points": 4
+    },
+    {
+     "feature": "any_urgency",
+     "points": 3
+    },
+    {
+     "feature": "any_private_or_move",
+     "points": 3
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "points": 4
+    },
+    {
+     "feature": "any_acknowledges_then_presses",
+     "points": 2
+    },
+    {
+     "feature": "acknowledges_then_presses_ge2",
+     "points": 3
+    },
+    {
+     "feature": "info_types_ge2",
+     "points": 5
+    }
+   ]
+  }
+ },
+ "text": {
+  "bow_full": {
+   "C": 100.0,
+   "threshold": 0.554387448468223
+  },
+  "bow_last_sender": {
+   "C": 10.0,
+   "threshold": 0.5267579399199622
+  },
+  "length_only": {
+   "C": 100.0,
+   "threshold": 0.5420734813414365
+  }
+ }
+}

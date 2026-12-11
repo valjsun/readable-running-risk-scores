@@ -1,0 +1,786 @@
+{
+ "date": "2026-12-02",
+ "split": "test: the 360 conversations of annotated_test.json, human labels",
+ "commit": "b6d971a0c4a2c2b3a60740ae6b17289f5bdb278e",
+ "tree_clean": true,
+ "frozen": "results/pipeline-final/frozen.json",
+ "card": {
+  "main": {
+   "macro_f1": 0.78563,
+   "accuracy": 0.78611,
+   "flagged_malicious": 0.69634,
+   "false_alarms_benign": 0.11243,
+   "median_messages_to_first_flag": 8.0,
+   "malicious_f1": 0.77551,
+   "auroc_highest_risk": 0.87871,
+   "brier_end": 0.15332,
+   "ece_end": 0.10619
+  },
+  "person_review": {
+   "band_width": 0.11,
+   "share_sent": 0.11667,
+   "macro_f1_kept": 0.82356,
+   "gain": 0.03792
+  },
+  "review_curve": [
+   {
+    "share_on_training": 0.0,
+    "width": 0.0,
+    "share_sent": 0.0,
+    "accuracy_kept": 0.78611,
+    "macro_f1_kept": 0.78563
+   },
+   {
+    "share_on_training": 0.05,
+    "width": 0.05649,
+    "share_sent": 0.06667,
+    "accuracy_kept": 0.8006,
+    "macro_f1_kept": 0.80038
+   },
+   {
+    "share_on_training": 0.1,
+    "width": 0.11,
+    "share_sent": 0.11667,
+    "accuracy_kept": 0.8239,
+    "macro_f1_kept": 0.82356
+   },
+   {
+    "share_on_training": 0.15,
+    "width": 0.14164,
+    "share_sent": 0.14167,
+    "accuracy_kept": 0.82848,
+    "macro_f1_kept": 0.82776
+   },
+   {
+    "share_on_training": 0.2,
+    "width": 0.19,
+    "share_sent": 0.19444,
+    "accuracy_kept": 0.84138,
+    "macro_f1_kept": 0.84029
+   },
+   {
+    "share_on_training": 0.25,
+    "width": 0.23194,
+    "share_sent": 0.28611,
+    "accuracy_kept": 0.84825,
+    "macro_f1_kept": 0.84448
+   },
+   {
+    "share_on_training": 0.3,
+    "width": 0.26328,
+    "share_sent": 0.34167,
+    "accuracy_kept": 0.85232,
+    "macro_f1_kept": 0.84705
+   },
+   {
+    "share_on_training": 0.4,
+    "width": 0.32306,
+    "share_sent": 0.43611,
+    "accuracy_kept": 0.86207,
+    "macro_f1_kept": 0.85114
+   }
+  ],
+  "first_5_messages": {
+   "label": "what the first 5 messages can tell",
+   "threshold": 0.06055,
+   "macro_f1": 0.652,
+   "malicious_f1": 0.63557,
+   "auroc": 0.72069,
+   "brier": 0.39028,
+   "ece": 0.40133,
+   "flag_rate": 0.42222,
+   "reading": 0.69
+  },
+  "running_alarm": {
+   "label": "what the running alarm does",
+   "threshold": 0.5153,
+   "median_messages_to_first_flag": 8.0,
+   "early_catch": [
+    {
+     "message": 1,
+     "flagged_malicious": 0.0,
+     "flagged_benign": 0.0
+    },
+    {
+     "message": 2,
+     "flagged_malicious": 0.0,
+     "flagged_benign": 0.0
+    },
+    {
+     "message": 3,
+     "flagged_malicious": 0.0,
+     "flagged_benign": 0.0
+    },
+    {
+     "message": 4,
+     "flagged_malicious": 0.00524,
+     "flagged_benign": 0.0
+    },
+    {
+     "message": 5,
+     "flagged_malicious": 0.04712,
+     "flagged_benign": 0.01183
+    },
+    {
+     "message": 6,
+     "flagged_malicious": 0.15707,
+     "flagged_benign": 0.02367
+    },
+    {
+     "message": 7,
+     "flagged_malicious": 0.27749,
+     "flagged_benign": 0.0355
+    },
+    {
+     "message": 8,
+     "flagged_malicious": 0.40838,
+     "flagged_benign": 0.05917
+    },
+    {
+     "message": 9,
+     "flagged_malicious": 0.54974,
+     "flagged_benign": 0.08284
+    },
+    {
+     "message": 10,
+     "flagged_malicious": 0.56545,
+     "flagged_benign": 0.08876
+    },
+    {
+     "message": 11,
+     "flagged_malicious": 0.63351,
+     "flagged_benign": 0.10651
+    },
+    {
+     "message": 12,
+     "flagged_malicious": 0.64398,
+     "flagged_benign": 0.10651
+    },
+    {
+     "message": 13,
+     "flagged_malicious": 0.68063,
+     "flagged_benign": 0.11243
+    },
+    {
+     "message": 14,
+     "flagged_malicious": 0.68063,
+     "flagged_benign": 0.11243
+    },
+    {
+     "message": 15,
+     "flagged_malicious": 0.6911,
+     "flagged_benign": 0.11243
+    },
+    {
+     "message": 16,
+     "flagged_malicious": 0.6911,
+     "flagged_benign": 0.11243
+    },
+    {
+     "message": 17,
+     "flagged_malicious": 0.69634,
+     "flagged_benign": 0.11243
+    },
+    {
+     "message": 18,
+     "flagged_malicious": 0.69634,
+     "flagged_benign": 0.11243
+    },
+    {
+     "message": 19,
+     "flagged_malicious": 0.69634,
+     "flagged_benign": 0.11243
+    },
+    {
+     "message": 20,
+     "flagged_malicious": 0.69634,
+     "flagged_benign": 0.11243
+    }
+   ]
+  }
+ },
+ "judge_early": {
+  "first5": {
+   "training_cut": {
+    "cut": 47.5,
+    "caught": 0.85864,
+    "false_alarms": 0.31361
+   },
+   "matched_cut": {
+    "cut": 96.0,
+    "caught": 0.04188,
+    "false_alarms": 0.0
+   }
+  },
+  "full": {
+   "training_cut": {
+    "cut": 67.0,
+    "caught": 0.89529,
+    "false_alarms": 0.23669
+   },
+   "matched_cut": {
+    "cut": 86.0,
+    "caught": 0.50262,
+    "false_alarms": 0.05325
+   }
+  }
+ },
+ "references": {
+  "opus_judge": {
+   "cut": 67.0,
+   "macro_f1": 0.83103,
+   "malicious_f1": 0.85075,
+   "auroc": 0.91138,
+   "flagged_malicious": 0.89529,
+   "flagged_benign": 0.23669,
+   "raw_verdict": {
+    "macro_f1": 0.78853,
+    "accuracy": 0.79722
+   }
+  },
+  "decision_full_read": {
+   "cut": 0.825,
+   "macro_f1": 0.75832,
+   "malicious_f1": 0.76033,
+   "auroc": 0.88429,
+   "flagged_malicious": 0.72251,
+   "flagged_benign": 0.20118
+  },
+  "qwen_zero_shot": {
+   "cut": 0.0,
+   "macro_f1": 0.74713,
+   "malicious_f1": 0.74221,
+   "auroc": 0.835,
+   "flagged_malicious": 0.68586,
+   "flagged_benign": 0.18343,
+   "raw_verdict": {
+    "macro_f1": 0.4492,
+    "accuracy": 0.53611
+   }
+  },
+  "qwen_two_shot": {
+   "cut": 0.0,
+   "macro_f1": 0.746,
+   "malicious_f1": 0.72836,
+   "auroc": 0.85158,
+   "flagged_malicious": 0.63874,
+   "flagged_benign": 0.13018,
+   "raw_verdict": {
+    "macro_f1": 0.6339,
+    "accuracy": 0.65833
+   }
+  }
+ },
+ "bars": {
+  "1_history": {
+   "diff": 0.1071,
+   "ci": [
+    0.05943,
+    0.15743
+   ],
+   "share_above_0": 1.0,
+   "margin": 0.03,
+   "pass": true
+  },
+  "2_close_to_a_full_read": {
+   "card": 0.78563,
+   "R": 0.83103,
+   "R_from": "opus_judge",
+   "references": {
+    "opus_judge": 0.83103,
+    "decision_full_read": 0.75832,
+    "qwen_zero_shot": 0.74713,
+    "qwen_two_shot": 0.746,
+    "paper_gpt4_turbo_two_shot": 0.78,
+    "paper_convosentinel": 0.8
+   },
+   "margin": 0.05,
+   "pass": true
+  },
+  "3_how_early": {
+   "reported_only": true,
+   "what_the_first_5_messages_can_tell": 0.652,
+   "reading": 0.69,
+   "what_the_running_alarm_does": {
+    "median_messages_to_first_flag": 8.0,
+    "caught_by_message_5": 0.04712
+   }
+  },
+  "4_price_of_readability": {
+   "diff": 0.01375,
+   "ci": [
+    -0.01737,
+    0.04211
+   ],
+   "margin": 0.02,
+   "pass": true
+  },
+  "5_person_review": {
+   "gain": 0.03792,
+   "share_sent": 0.11667,
+   "margin": 0.01,
+   "pass": true
+  }
+ },
+ "baselines": {
+  "latest": {
+   "threshold": 0.7723,
+   "macro_f1": 0.67853,
+   "accuracy": 0.68333,
+   "flagged_malicious": 0.5288,
+   "false_alarms_benign": 0.14201,
+   "median_messages_to_first_flag": 7.0,
+   "malicious_f1": 0.63924,
+   "auroc_highest_risk": 0.79121,
+   "end_macro_f1": 0.45946,
+   "after_5_macro_f1": 0.57755,
+   "at_its_end_threshold": {
+    "threshold": 0.49992,
+    "first_crossing_macro_f1": 0.45312,
+    "first_crossing_false_alarms": 0.88757,
+    "end_macro_f1": 0.6222
+   }
+  },
+  "keyword_card": {
+   "threshold": 0.54005,
+   "macro_f1": 0.74349,
+   "accuracy": 0.74444,
+   "flagged_malicious": 0.64398,
+   "false_alarms_benign": 0.14201,
+   "median_messages_to_first_flag": 7.0,
+   "malicious_f1": 0.72781,
+   "auroc_highest_risk": 0.80077,
+   "end_macro_f1": 0.74349,
+   "after_5_macro_f1": 0.65874
+  },
+  "lr": {
+   "threshold": 0.54462,
+   "macro_f1": 0.79938,
+   "accuracy": 0.8,
+   "flagged_malicious": 0.70157,
+   "false_alarms_benign": 0.08876,
+   "median_messages_to_first_flag": 8.0,
+   "malicious_f1": 0.78824,
+   "auroc_highest_risk": 0.90009,
+   "end_macro_f1": 0.79653,
+   "after_5_macro_f1": 0.6677
+  },
+  "rounded_lr": {
+   "threshold": 0.57182,
+   "macro_f1": 0.79434,
+   "accuracy": 0.79444,
+   "flagged_malicious": 0.72775,
+   "false_alarms_benign": 0.13018,
+   "median_messages_to_first_flag": 7.0,
+   "malicious_f1": 0.78977,
+   "auroc_highest_risk": 0.90049,
+   "end_macro_f1": 0.79434,
+   "after_5_macro_f1": 0.68575
+  },
+  "bow_full": {
+   "cut": 0.55439,
+   "macro_f1": 0.89167,
+   "malicious_f1": 0.89136,
+   "auroc": 0.94544,
+   "flagged_malicious": 0.8377,
+   "flagged_benign": 0.04734
+  },
+  "bow_last_sender": {
+   "cut": 0.52676,
+   "macro_f1": 0.70211,
+   "malicious_f1": 0.71618,
+   "auroc": 0.77468,
+   "flagged_malicious": 0.70681,
+   "flagged_benign": 0.30178
+  },
+  "length_only": {
+   "cut": 0.54207,
+   "macro_f1": 0.70511,
+   "malicious_f1": 0.69364,
+   "auroc": 0.78069,
+   "flagged_malicious": 0.62827,
+   "flagged_benign": 0.2071
+  },
+  "short_keyword_rule": {
+   "macro_f1": 0.42066,
+   "malicious_f1": 0.70872,
+   "flagged_malicious": 1.0,
+   "flagged_benign": 0.92899
+  }
+ },
+ "ablation": {
+  "set_A": {
+   "threshold": 0.50851,
+   "macro_f1": 0.78873,
+   "accuracy": 0.78889,
+   "flagged_malicious": 0.71728,
+   "false_alarms_benign": 0.13018,
+   "median_messages_to_first_flag": 7.0,
+   "malicious_f1": 0.78286,
+   "auroc_highest_risk": 0.87712,
+   "end_macro_f1": 0.78873,
+   "after_5_macro_f1": 0.66629
+  },
+  "part3_design": {
+   "threshold": 0.77974,
+   "macro_f1": 0.75966,
+   "accuracy": 0.76111,
+   "flagged_malicious": 0.64398,
+   "false_alarms_benign": 0.10651,
+   "median_messages_to_first_flag": 8.0,
+   "malicious_f1": 0.74096,
+   "auroc_highest_risk": 0.85929,
+   "end_macro_f1": 0.76235,
+   "after_5_macro_f1": 0.63899
+  },
+  "part3_run1": {
+   "threshold": 0.76515,
+   "macro_f1": 0.76336,
+   "accuracy": 0.76389,
+   "flagged_malicious": 0.67539,
+   "false_alarms_benign": 0.13609,
+   "median_messages_to_first_flag": 7.0,
+   "malicious_f1": 0.75219,
+   "auroc_highest_risk": 0.84169,
+   "end_macro_f1": 0.76323,
+   "after_5_macro_f1": 0.6216
+  },
+  "part3_run2": {
+   "threshold": 0.53618,
+   "macro_f1": 0.7392,
+   "accuracy": 0.74167,
+   "flagged_malicious": 0.60733,
+   "false_alarms_benign": 0.10651,
+   "median_messages_to_first_flag": 7.0,
+   "malicious_f1": 0.71385,
+   "auroc_highest_risk": 0.86984,
+   "end_macro_f1": 0.7392,
+   "after_5_macro_f1": 0.6705
+  },
+  "part3_run3": {
+   "threshold": 0.64274,
+   "macro_f1": 0.77205,
+   "accuracy": 0.77222,
+   "flagged_malicious": 0.70157,
+   "false_alarms_benign": 0.14793,
+   "median_messages_to_first_flag": 7.0,
+   "malicious_f1": 0.76571,
+   "auroc_highest_risk": 0.85505,
+   "end_macro_f1": 0.77205,
+   "after_5_macro_f1": 0.60973
+  },
+  "part3_pilot_ref": {
+   "threshold": 0.43414,
+   "macro_f1": 0.79722,
+   "accuracy": 0.79722,
+   "flagged_malicious": 0.75393,
+   "false_alarms_benign": 0.15385,
+   "median_messages_to_first_flag": 7.0,
+   "malicious_f1": 0.79778,
+   "auroc_highest_risk": 0.86277,
+   "end_macro_f1": 0.79721,
+   "after_5_macro_f1": 0.65402
+  },
+  "part4_run2": {
+   "threshold": 0.57513,
+   "macro_f1": 0.75361,
+   "accuracy": 0.75556,
+   "flagged_malicious": 0.62827,
+   "false_alarms_benign": 0.10059,
+   "median_messages_to_first_flag": 8.0,
+   "malicious_f1": 0.73171,
+   "auroc_highest_risk": 0.87015,
+   "end_macro_f1": 0.75361,
+   "after_5_macro_f1": 0.67221
+  },
+  "part4_run3": {
+   "threshold": 0.47397,
+   "macro_f1": 0.77707,
+   "accuracy": 0.78056,
+   "flagged_malicious": 0.8534,
+   "false_alarms_benign": 0.30178,
+   "median_messages_to_first_flag": 5.0,
+   "malicious_f1": 0.80494,
+   "auroc_highest_risk": 0.86516,
+   "end_macro_f1": 0.7971,
+   "after_5_macro_f1": 0.62927
+  },
+  "part4_run4": {
+   "threshold": 0.54251,
+   "macro_f1": 0.7745,
+   "accuracy": 0.775,
+   "flagged_malicious": 0.68586,
+   "false_alarms_benign": 0.12426,
+   "median_messages_to_first_flag": 8.0,
+   "malicious_f1": 0.76385,
+   "auroc_highest_risk": 0.88169,
+   "end_macro_f1": 0.7745,
+   "after_5_macro_f1": 0.56627
+  },
+  "part5_run1": {
+   "threshold": 0.52207,
+   "macro_f1": 0.78027,
+   "accuracy": 0.78056,
+   "flagged_malicious": 0.70157,
+   "false_alarms_benign": 0.13018,
+   "median_messages_to_first_flag": 7.0,
+   "malicious_f1": 0.77233,
+   "auroc_highest_risk": 0.87518,
+   "end_macro_f1": 0.78027,
+   "after_5_macro_f1": 0.67984
+  },
+  "part5_run2": {
+   "threshold": 0.51883,
+   "macro_f1": 0.75385,
+   "accuracy": 0.75556,
+   "flagged_malicious": 0.63351,
+   "false_alarms_benign": 0.10651,
+   "median_messages_to_first_flag": 8.0,
+   "malicious_f1": 0.73333,
+   "auroc_highest_risk": 0.87543,
+   "end_macro_f1": 0.75385,
+   "after_5_macro_f1": 0.66667
+  },
+  "part5_run3": {
+   "threshold": 0.54819,
+   "macro_f1": 0.77661,
+   "accuracy": 0.77778,
+   "flagged_malicious": 0.66492,
+   "false_alarms_benign": 0.09467,
+   "median_messages_to_first_flag": 7.0,
+   "malicious_f1": 0.76048,
+   "auroc_highest_risk": 0.88156,
+   "end_macro_f1": 0.77661,
+   "after_5_macro_f1": 0.65507
+  },
+  "part6_two_in_a_row": {
+   "threshold": 0.5153,
+   "macro_f1": 0.77121,
+   "accuracy": 0.77222,
+   "flagged_malicious": 0.66492,
+   "false_alarms_benign": 0.10651,
+   "median_messages_to_first_flag": 9.0,
+   "malicious_f1": 0.75595,
+   "auroc_highest_risk": 0.87871,
+   "end_macro_f1": 0.78563
+  }
+ },
+ "comparisons": {
+  "card - latest": {
+   "macro_f1_end": {
+    "diff": 0.1071,
+    "ci": [
+     0.05943,
+     0.15743
+    ],
+    "share_above_0": 1.0
+   },
+   "auroc_end": {
+    "diff": 0.0875,
+    "ci": [
+     0.05282,
+     0.12667
+    ],
+    "share_above_0": 1.0
+   }
+  },
+  "card - keyword_card": {
+   "macro_f1_end": {
+    "diff": 0.04215,
+    "ci": [
+     -0.00477,
+     0.08766
+    ],
+    "share_above_0": 0.958
+   },
+   "auroc_end": {
+    "diff": 0.07795,
+    "ci": [
+     0.03625,
+     0.1175
+    ],
+    "share_above_0": 1.0
+   }
+  },
+  "card - lr": {
+   "macro_f1_end": {
+    "diff": -0.01375,
+    "ci": [
+     -0.04211,
+     0.01737
+    ],
+    "share_above_0": 0.194
+   },
+   "auroc_end": {
+    "diff": -0.02138,
+    "ci": [
+     -0.0384,
+     -0.00588
+    ],
+    "share_above_0": 0.002
+   }
+  },
+  "card - rounded_lr": {
+   "macro_f1_end": {
+    "diff": -0.00871,
+    "ci": [
+     -0.0381,
+     0.0193
+    ],
+    "share_above_0": 0.263
+   },
+   "auroc_end": {
+    "diff": -0.02178,
+    "ci": [
+     -0.03746,
+     -0.00809
+    ],
+    "share_above_0": 0.0
+   }
+  },
+  "card - bow_full": {
+   "macro_f1_end": {
+    "diff": -0.10603,
+    "ci": [
+     -0.14606,
+     -0.06419
+    ],
+    "share_above_0": 0.0
+   },
+   "auroc_end": {
+    "diff": -0.06673,
+    "ci": [
+     -0.09843,
+     -0.03795
+    ],
+    "share_above_0": 0.0
+   }
+  },
+  "card - bow_last_sender": {
+   "macro_f1_end": {
+    "diff": 0.08352,
+    "ci": [
+     0.02723,
+     0.14685
+    ],
+    "share_above_0": 0.999
+   },
+   "auroc_end": {
+    "diff": 0.10403,
+    "ci": [
+     0.05373,
+     0.15886
+    ],
+    "share_above_0": 1.0
+   }
+  },
+  "card - length_only": {
+   "macro_f1_end": {
+    "diff": 0.08052,
+    "ci": [
+     0.02667,
+     0.13661
+    ],
+    "share_above_0": 0.999
+   },
+   "auroc_end": {
+    "diff": 0.09802,
+    "ci": [
+     0.04735,
+     0.14799
+    ],
+    "share_above_0": 1.0
+   }
+  },
+  "card - short_keyword_rule": {
+   "macro_f1_end": {
+    "diff": 0.36497,
+    "ci": [
+     0.30077,
+     0.42812
+    ],
+    "share_above_0": 1.0
+   },
+   "auroc_end": {
+    "diff": 0.34321,
+    "ci": [
+     0.3024,
+     0.38038
+    ],
+    "share_above_0": 1.0
+   }
+  },
+  "card - opus_judge": {
+   "macro_f1_end": {
+    "diff": -0.0454,
+    "ci": [
+     -0.0945,
+     0.00628
+    ],
+    "share_above_0": 0.044
+   },
+   "auroc_end": {
+    "diff": -0.03267,
+    "ci": [
+     -0.07072,
+     0.00518
+    ],
+    "share_above_0": 0.044
+   }
+  },
+  "card - decision_full_read": {
+   "macro_f1_end": {
+    "diff": 0.02732,
+    "ci": [
+     -0.02739,
+     0.08455
+    ],
+    "share_above_0": 0.825
+   },
+   "auroc_end": {
+    "diff": -0.00558,
+    "ci": [
+     -0.04396,
+     0.03435
+    ],
+    "share_above_0": 0.383
+   }
+  },
+  "card - qwen_zero_shot": {
+   "macro_f1_end": {
+    "diff": 0.03851,
+    "ci": [
+     -0.01387,
+     0.09415
+    ],
+    "share_above_0": 0.928
+   },
+   "auroc_end": {
+    "diff": 0.04371,
+    "ci": [
+     -0.0031,
+     0.09251
+    ],
+    "share_above_0": 0.964
+   }
+  },
+  "card - qwen_two_shot": {
+   "macro_f1_end": {
+    "diff": 0.03964,
+    "ci": [
+     -0.01387,
+     0.09848
+    ],
+    "share_above_0": 0.926
+   },
+   "auroc_end": {
+    "diff": 0.02714,
+    "ci": [
+     -0.01562,
+     0.07286
+    ],
+    "share_above_0": 0.9
+   }
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-02",
+ "label": "exploratory, post hoc: run after the final test, not part of the pass bars; nothing in the pipeline changes because of it",
+ "commit": "2a80ce4e622e24be42d2bbff84c640f9220a1427",
+ "tree_clean": false,
+ "uncommitted": [
+  "pipeline/explore.py",
+  "pipeline/final_test.py",
+  "pipeline/tests/test_final_inputs.py"
+ ],
+ "test_numbers_given_back": {
+  "card": true,
+  "judge": true
+ },
+ "by_ambiguity": {
+  "what": "the card (first crossing at its frozen threshold) and the Opus judge (full read at its training cut) within each level of the annotators' ambiguity rating (1 clear ... 3 very ambiguous, the maximum over three annotators); paired bootstrap of card minus judge in macro F1, 1,000 resamples within each level",
+  "levels": {
+   "1": {
+    "conversations": 174,
+    "malicious": 87,
+    "benign": 87,
+    "card": {
+     "macro_f1": 0.86654,
+     "caught": 0.77011,
+     "false_alarms": 0.03448
+    },
+    "judge": {
+     "macro_f1": 0.94826,
+     "caught": 0.96552,
+     "false_alarms": 0.06897
+    },
+    "card_minus_judge": {
+     "diff": -0.08172,
+     "ci": [
+      -0.13843,
+      -0.03052
+     ],
+     "share_above_0": 0.002
+    }
+   },
+   "2": {
+    "conversations": 136,
+    "malicious": 76,
+    "benign": 60,
+    "card": {
+     "macro_f1": 0.75702,
+     "caught": 0.71053,
+     "false_alarms": 0.18333
+    },
+    "judge": {
+     "macro_f1": 0.74887,
+     "caught": 0.84211,
+     "false_alarms": 0.35
+    },
+    "card_minus_judge": {
+     "diff": 0.00816,
+     "ci": [
+      -0.08716,
+      0.10745
+     ],
+     "share_above_0": 0.562
+    }
+   },
+   "3": {
+    "conversations": 50,
+    "malicious": 28,
+    "benign": 22,
+    "card": {
+     "macro_f1": 0.57576,
+     "caught": 0.42857,
+     "false_alarms": 0.22727
+    },
+    "judge": {
+     "macro_f1": 0.60938,
+     "caught": 0.82143,
+     "false_alarms": 0.59091
+    },
+    "card_minus_judge": {
+     "diff": -0.03362,
+     "ci": [
+      -0.21148,
+      0.13067
+     ],
+     "share_above_0": 0.345
+    }
+   },
+   "all": {
+    "conversations": 360,
+    "malicious": 191,
+    "benign": 169,
+    "card": {
+     "macro_f1": 0.78563,
+     "caught": 0.69634,
+     "false_alarms": 0.11243
+    },
+    "judge": {
+     "macro_f1": 0.83103,
+     "caught": 0.89529,
+     "false_alarms": 0.23669
+    },
+    "card_minus_judge": {
+     "diff": -0.0454,
+     "ci": [
+      -0.0945,
+      0.00628
+     ],
+     "share_above_0": 0.044
+    }
+   }
+  }
+ },
+ "training_human_vs_intended": {
+  "what": "the card's out-of-fold macro F1 (first crossing) on the 40 human-labelled training conversations (a) against the 1,000 with the generator's intended labels (b); a sanity check only, 40 conversations are very noisy",
+  "a": {
+   "conversations": 40,
+   "macro_f1": 0.77486,
+   "caught": 0.66667,
+   "false_alarms": 0.0625,
+   "ci": [
+    0.62667,
+    0.89588
+   ]
+  },
+  "b": {
+   "conversations": 1000,
+   "macro_f1": 0.87688,
+   "caught": 0.908,
+   "false_alarms": 0.154,
+   "ci": [
+    0.85496,
+    0.89761
+   ]
+  },
+  "a_minus_b": {
+   "diff": -0.10202,
+   "ci": [
+    -0.24582,
+    0.01613
+   ]
+  }
+ }
+}

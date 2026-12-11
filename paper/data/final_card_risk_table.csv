@@ -1,0 +1,27 @@
+points,risk,reachable_on_yes_no_labels,at_or_above_threshold,sources
+0,0.004767,yes,no,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+1,0.008105,no,no,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+2,0.013748,yes,no,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+3,0.023228,yes,no,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+4,0.038987,yes,no,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+5,0.064729,yes,no,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+6,0.105599,yes,no,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+7,0.16765,yes,no,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+8,0.255736,yes,no,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+9,0.369555,yes,no,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+10,0.5,yes,no,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+11,0.630445,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+12,0.744264,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+13,0.83235,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+14,0.894401,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+15,0.935271,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+16,0.961013,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+17,0.976772,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+18,0.986252,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+19,0.991895,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+20,0.995233,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+21,0.9972,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+22,0.998357,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+23,0.999036,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+24,0.999435,no,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier
+25,0.999669,yes,yes,risk=results/pipeline-final/frozen.json@uncommitted:final_card/intercept; risk=results/pipeline-final/frozen.json@uncommitted:final_card/multiplier

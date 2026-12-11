@@ -1,0 +1,763 @@
+{
+ "date": "2026-12-06",
+ "label": "computed after the final run (on Dec 6, for the paper), from its saved inputs and with the same resamples: the run itself saved paired intervals only for macro F1 and AUROC. Planned metrics (docs/preregistration.md: differences come with 95% paired bootstrap intervals), so not labelled 'added after the test' (decided on Dec 6); report-only, nothing in the pipeline changes",
+ "commit": "859a81cc8c5de38a001fcf270bb7dfb2c7fe0aa3",
+ "tree_clean": true,
+ "uncommitted": [],
+ "test_numbers_given_back": {
+  "card: macro_f1": true,
+  "card: caught": true,
+  "card: false_alarms": true,
+  "latest: macro_f1": true,
+  "latest: caught": true,
+  "latest: false_alarms": true,
+  "keyword_card: macro_f1": true,
+  "keyword_card: caught": true,
+  "keyword_card: false_alarms": true,
+  "lr: macro_f1": true,
+  "lr: caught": true,
+  "lr: false_alarms": true,
+  "rounded_lr: macro_f1": true,
+  "rounded_lr: caught": true,
+  "rounded_lr: false_alarms": true,
+  "bow_full: macro_f1": true,
+  "bow_full: caught": true,
+  "bow_full: false_alarms": true,
+  "bow_last_sender: macro_f1": true,
+  "bow_last_sender: caught": true,
+  "bow_last_sender: false_alarms": true,
+  "length_only: macro_f1": true,
+  "length_only: caught": true,
+  "length_only: false_alarms": true,
+  "short_keyword_rule: macro_f1": true,
+  "short_keyword_rule: caught": true,
+  "short_keyword_rule: false_alarms": true,
+  "latest_end_threshold_first_crossing: macro_f1": true,
+  "latest_end_threshold_first_crossing: false_alarms": true,
+  "latest_end_threshold_end: macro_f1": true,
+  "opus_judge: macro_f1": true,
+  "opus_judge: caught": true,
+  "opus_judge: false_alarms": true,
+  "opus_judge_raw_verdict: macro_f1": true,
+  "opus_judge_raw_verdict: caught": true,
+  "opus_judge_raw_verdict: false_alarms": true,
+  "decision_full_read: macro_f1": true,
+  "decision_full_read: caught": true,
+  "decision_full_read: false_alarms": true,
+  "qwen_zero_shot: macro_f1": true,
+  "qwen_zero_shot: caught": true,
+  "qwen_zero_shot: false_alarms": true,
+  "qwen_zero_shot_raw_verdict: macro_f1": true,
+  "qwen_zero_shot_raw_verdict: caught": true,
+  "qwen_zero_shot_raw_verdict: false_alarms": true,
+  "qwen_two_shot: macro_f1": true,
+  "qwen_two_shot: caught": true,
+  "qwen_two_shot: false_alarms": true,
+  "qwen_two_shot_raw_verdict: macro_f1": true,
+  "qwen_two_shot_raw_verdict: caught": true,
+  "qwen_two_shot_raw_verdict: false_alarms": true,
+  "card - latest: macro_f1_end": true,
+  "card - latest: auroc_end": true,
+  "card - keyword_card: macro_f1_end": true,
+  "card - keyword_card: auroc_end": true,
+  "card - lr: macro_f1_end": true,
+  "card - lr: auroc_end": true,
+  "card - rounded_lr: macro_f1_end": true,
+  "card - rounded_lr: auroc_end": true,
+  "card - bow_full: macro_f1_end": true,
+  "card - bow_full: auroc_end": true,
+  "card - bow_last_sender: macro_f1_end": true,
+  "card - bow_last_sender: auroc_end": true,
+  "card - length_only: macro_f1_end": true,
+  "card - length_only: auroc_end": true,
+  "card - short_keyword_rule: macro_f1_end": true,
+  "card - short_keyword_rule: auroc_end": true,
+  "card - opus_judge: macro_f1_end": true,
+  "card - opus_judge: auroc_end": true,
+  "card - decision_full_read: macro_f1_end": true,
+  "card - decision_full_read: auroc_end": true,
+  "card - qwen_zero_shot: macro_f1_end": true,
+  "card - qwen_zero_shot: auroc_end": true,
+  "card - qwen_two_shot: macro_f1_end": true,
+  "card - qwen_two_shot: auroc_end": true,
+  "card - latest: same resamples": true,
+  "card - keyword_card: same resamples": true,
+  "card - lr: same resamples": true,
+  "card - rounded_lr: same resamples": true,
+  "card - bow_full: same resamples": true,
+  "card - bow_last_sender: same resamples": true,
+  "card - length_only: same resamples": true,
+  "card - short_keyword_rule: same resamples": true,
+  "card - opus_judge: same resamples": true,
+  "card - decision_full_read: same resamples": true,
+  "card - qwen_zero_shot: same resamples": true,
+  "card - qwen_two_shot: same resamples": true
+ },
+ "n_boot": 1000,
+ "seed": 0,
+ "conversations": {
+  "malicious": 191,
+  "benign": 169
+ },
+ "rows": {
+  "what": "each row's macro F1, caught (share of the malicious conversations flagged) and false alarms (share of the benign ones flagged), with the counts, from its flags on the 360 test conversations (human labels)",
+  "card": {
+   "macro_f1": 0.78563,
+   "caught": 0.69634,
+   "false_alarms": 0.11243,
+   "caught_n": 133,
+   "false_alarm_n": 19,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "latest": {
+   "macro_f1": 0.67853,
+   "caught": 0.5288,
+   "false_alarms": 0.14201,
+   "caught_n": 101,
+   "false_alarm_n": 24,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "keyword_card": {
+   "macro_f1": 0.74349,
+   "caught": 0.64398,
+   "false_alarms": 0.14201,
+   "caught_n": 123,
+   "false_alarm_n": 24,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "lr": {
+   "macro_f1": 0.79938,
+   "caught": 0.70157,
+   "false_alarms": 0.08876,
+   "caught_n": 134,
+   "false_alarm_n": 15,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "rounded_lr": {
+   "macro_f1": 0.79434,
+   "caught": 0.72775,
+   "false_alarms": 0.13018,
+   "caught_n": 139,
+   "false_alarm_n": 22,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "latest_end_threshold_first_crossing": {
+   "macro_f1": 0.45312,
+   "caught": 0.97906,
+   "false_alarms": 0.88757,
+   "caught_n": 187,
+   "false_alarm_n": 150,
+   "saved_before": [
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "latest_end_threshold_end": {
+   "macro_f1": 0.6222,
+   "caught": 0.50785,
+   "false_alarms": 0.2426,
+   "caught_n": 97,
+   "false_alarm_n": 41,
+   "saved_before": [
+    "macro_f1"
+   ]
+  },
+  "bow_full": {
+   "macro_f1": 0.89167,
+   "caught": 0.8377,
+   "false_alarms": 0.04734,
+   "caught_n": 160,
+   "false_alarm_n": 8,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "bow_last_sender": {
+   "macro_f1": 0.70211,
+   "caught": 0.70681,
+   "false_alarms": 0.30178,
+   "caught_n": 135,
+   "false_alarm_n": 51,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "length_only": {
+   "macro_f1": 0.70511,
+   "caught": 0.62827,
+   "false_alarms": 0.2071,
+   "caught_n": 120,
+   "false_alarm_n": 35,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "short_keyword_rule": {
+   "macro_f1": 0.42066,
+   "caught": 1.0,
+   "false_alarms": 0.92899,
+   "caught_n": 191,
+   "false_alarm_n": 157,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "opus_judge": {
+   "macro_f1": 0.83103,
+   "caught": 0.89529,
+   "false_alarms": 0.23669,
+   "caught_n": 171,
+   "false_alarm_n": 40,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "opus_judge_raw_verdict": {
+   "macro_f1": 0.78853,
+   "caught": 0.94241,
+   "false_alarms": 0.36686,
+   "caught_n": 180,
+   "false_alarm_n": 62,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "decision_full_read": {
+   "macro_f1": 0.75832,
+   "caught": 0.72251,
+   "false_alarms": 0.20118,
+   "caught_n": 138,
+   "false_alarm_n": 34,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "qwen_zero_shot": {
+   "macro_f1": 0.74713,
+   "caught": 0.68586,
+   "false_alarms": 0.18343,
+   "caught_n": 131,
+   "false_alarm_n": 31,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "qwen_zero_shot_raw_verdict": {
+   "macro_f1": 0.4492,
+   "caught": 0.13089,
+   "false_alarms": 0.00592,
+   "caught_n": 25,
+   "false_alarm_n": 1,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "qwen_two_shot": {
+   "macro_f1": 0.746,
+   "caught": 0.63874,
+   "false_alarms": 0.13018,
+   "caught_n": 122,
+   "false_alarm_n": 22,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  },
+  "qwen_two_shot_raw_verdict": {
+   "macro_f1": 0.6339,
+   "caught": 0.37696,
+   "false_alarms": 0.02367,
+   "caught_n": 72,
+   "false_alarm_n": 4,
+   "saved_before": [
+    "caught",
+    "false_alarms",
+    "macro_f1"
+   ]
+  }
+ },
+ "card_minus_row": {
+  "what": "the card's flags minus each row's in macro F1, caught and false alarms: the difference, its 95% paired bootstrap interval (percentiles 2.5 and 97.5 over the same 1,000 resamples for every row) and the share of resamples above 0",
+  "latest": {
+   "macro_f1": {
+    "diff": 0.1071,
+    "ci": [
+     0.05943,
+     0.15743
+    ],
+    "share_above_0": 1.0
+   },
+   "caught": {
+    "diff": 0.16754,
+    "ci": [
+     0.09299,
+     0.24735
+    ],
+    "share_above_0": 1.0
+   },
+   "false_alarms": {
+    "diff": -0.02959,
+    "ci": [
+     -0.08573,
+     0.0234
+    ],
+    "share_above_0": 0.113
+   }
+  },
+  "keyword_card": {
+   "macro_f1": {
+    "diff": 0.04215,
+    "ci": [
+     -0.00477,
+     0.08766
+    ],
+    "share_above_0": 0.958
+   },
+   "caught": {
+    "diff": 0.05236,
+    "ci": [
+     -0.02002,
+     0.12043
+    ],
+    "share_above_0": 0.914
+   },
+   "false_alarms": {
+    "diff": -0.02959,
+    "ci": [
+     -0.08141,
+     0.02486
+    ],
+    "share_above_0": 0.143
+   }
+  },
+  "lr": {
+   "macro_f1": {
+    "diff": -0.01375,
+    "ci": [
+     -0.04211,
+     0.01737
+    ],
+    "share_above_0": 0.194
+   },
+   "caught": {
+    "diff": -0.00524,
+    "ci": [
+     -0.05079,
+     0.04002
+    ],
+    "share_above_0": 0.384
+   },
+   "false_alarms": {
+    "diff": 0.02367,
+    "ci": [
+     -0.01695,
+     0.06522
+    ],
+    "share_above_0": 0.851
+   }
+  },
+  "rounded_lr": {
+   "macro_f1": {
+    "diff": -0.00871,
+    "ci": [
+     -0.0381,
+     0.0193
+    ],
+    "share_above_0": 0.263
+   },
+   "caught": {
+    "diff": -0.03141,
+    "ci": [
+     -0.07001,
+     0.00982
+    ],
+    "share_above_0": 0.045
+   },
+   "false_alarms": {
+    "diff": -0.01775,
+    "ci": [
+     -0.05359,
+     0.01911
+    ],
+    "share_above_0": 0.143
+   }
+  },
+  "latest_end_threshold_first_crossing": {
+   "macro_f1": {
+    "diff": 0.33251,
+    "ci": [
+     0.26309,
+     0.39726
+    ],
+    "share_above_0": 1.0
+   },
+   "caught": {
+    "diff": -0.28272,
+    "ci": [
+     -0.34762,
+     -0.21382
+    ],
+    "share_above_0": 0.0
+   },
+   "false_alarms": {
+    "diff": -0.77515,
+    "ci": [
+     -0.83437,
+     -0.70655
+    ],
+    "share_above_0": 0.0
+   }
+  },
+  "latest_end_threshold_end": {
+   "macro_f1": {
+    "diff": 0.16343,
+    "ci": [
+     0.10978,
+     0.22327
+    ],
+    "share_above_0": 1.0
+   },
+   "caught": {
+    "diff": 0.18848,
+    "ci": [
+     0.10659,
+     0.28072
+    ],
+    "share_above_0": 1.0
+   },
+   "false_alarms": {
+    "diff": -0.13018,
+    "ci": [
+     -0.19554,
+     -0.06469
+    ],
+    "share_above_0": 0.001
+   }
+  },
+  "bow_full": {
+   "macro_f1": {
+    "diff": -0.10603,
+    "ci": [
+     -0.14606,
+     -0.06419
+    ],
+    "share_above_0": 0.0
+   },
+   "caught": {
+    "diff": -0.14136,
+    "ci": [
+     -0.2029,
+     -0.07777
+    ],
+    "share_above_0": 0.0
+   },
+   "false_alarms": {
+    "diff": 0.06509,
+    "ci": [
+     0.02339,
+     0.11243
+    ],
+    "share_above_0": 0.996
+   }
+  },
+  "bow_last_sender": {
+   "macro_f1": {
+    "diff": 0.08352,
+    "ci": [
+     0.02723,
+     0.14685
+    ],
+    "share_above_0": 0.999
+   },
+   "caught": {
+    "diff": -0.01047,
+    "ci": [
+     -0.08841,
+     0.07293
+    ],
+    "share_above_0": 0.4
+   },
+   "false_alarms": {
+    "diff": -0.18935,
+    "ci": [
+     -0.26509,
+     -0.11376
+    ],
+    "share_above_0": 0.0
+   }
+  },
+  "length_only": {
+   "macro_f1": {
+    "diff": 0.08052,
+    "ci": [
+     0.02667,
+     0.13661
+    ],
+    "share_above_0": 0.999
+   },
+   "caught": {
+    "diff": 0.06806,
+    "ci": [
+     -0.01571,
+     0.15708
+    ],
+    "share_above_0": 0.943
+   },
+   "false_alarms": {
+    "diff": -0.09467,
+    "ci": [
+     -0.15854,
+     -0.02957
+    ],
+    "share_above_0": 0.001
+   }
+  },
+  "short_keyword_rule": {
+   "macro_f1": {
+    "diff": 0.36497,
+    "ci": [
+     0.30077,
+     0.42812
+    ],
+    "share_above_0": 1.0
+   },
+   "caught": {
+    "diff": -0.30366,
+    "ci": [
+     -0.37222,
+     -0.23331
+    ],
+    "share_above_0": 0.0
+   },
+   "false_alarms": {
+    "diff": -0.81657,
+    "ci": [
+     -0.87285,
+     -0.75757
+    ],
+    "share_above_0": 0.0
+   }
+  },
+  "opus_judge": {
+   "macro_f1": {
+    "diff": -0.0454,
+    "ci": [
+     -0.0945,
+     0.00628
+    ],
+    "share_above_0": 0.044
+   },
+   "caught": {
+    "diff": -0.19895,
+    "ci": [
+     -0.26269,
+     -0.13126
+    ],
+    "share_above_0": 0.0
+   },
+   "false_alarms": {
+    "diff": -0.12426,
+    "ci": [
+     -0.19356,
+     -0.05847
+    ],
+    "share_above_0": 0.001
+   }
+  },
+  "opus_judge_raw_verdict": {
+   "macro_f1": {
+    "diff": -0.00289,
+    "ci": [
+     -0.05652,
+     0.05001
+    ],
+    "share_above_0": 0.47
+   },
+   "caught": {
+    "diff": -0.24607,
+    "ci": [
+     -0.31019,
+     -0.17931
+    ],
+    "share_above_0": 0.0
+   },
+   "false_alarms": {
+    "diff": -0.25444,
+    "ci": [
+     -0.3265,
+     -0.17976
+    ],
+    "share_above_0": 0.0
+   }
+  },
+  "decision_full_read": {
+   "macro_f1": {
+    "diff": 0.02732,
+    "ci": [
+     -0.02739,
+     0.08455
+    ],
+    "share_above_0": 0.825
+   },
+   "caught": {
+    "diff": -0.02618,
+    "ci": [
+     -0.11172,
+     0.05501
+    ],
+    "share_above_0": 0.233
+   },
+   "false_alarms": {
+    "diff": -0.08876,
+    "ci": [
+     -0.15851,
+     -0.01796
+    ],
+    "share_above_0": 0.008
+   }
+  },
+  "qwen_zero_shot": {
+   "macro_f1": {
+    "diff": 0.03851,
+    "ci": [
+     -0.01387,
+     0.09415
+    ],
+    "share_above_0": 0.928
+   },
+   "caught": {
+    "diff": 0.01047,
+    "ci": [
+     -0.06774,
+     0.09597
+    ],
+    "share_above_0": 0.597
+   },
+   "false_alarms": {
+    "diff": -0.07101,
+    "ci": [
+     -0.14205,
+     0.0
+    ],
+    "share_above_0": 0.015
+   }
+  },
+  "qwen_zero_shot_raw_verdict": {
+   "macro_f1": {
+    "diff": 0.33643,
+    "ci": [
+     0.27936,
+     0.39438
+    ],
+    "share_above_0": 1.0
+   },
+   "caught": {
+    "diff": 0.56545,
+    "ci": [
+     0.4923,
+     0.64286
+    ],
+    "share_above_0": 1.0
+   },
+   "false_alarms": {
+    "diff": 0.10651,
+    "ci": [
+     0.06077,
+     0.15698
+    ],
+    "share_above_0": 1.0
+   }
+  },
+  "qwen_two_shot": {
+   "macro_f1": {
+    "diff": 0.03964,
+    "ci": [
+     -0.01387,
+     0.09848
+    ],
+    "share_above_0": 0.926
+   },
+   "caught": {
+    "diff": 0.05759,
+    "ci": [
+     -0.02564,
+     0.14519
+    ],
+    "share_above_0": 0.896
+   },
+   "false_alarms": {
+    "diff": -0.01775,
+    "ci": [
+     -0.08113,
+     0.04404
+    ],
+    "share_above_0": 0.263
+   }
+  },
+  "qwen_two_shot_raw_verdict": {
+   "macro_f1": {
+    "diff": 0.15173,
+    "ci": [
+     0.09215,
+     0.21074
+    ],
+    "share_above_0": 1.0
+   },
+   "caught": {
+    "diff": 0.31937,
+    "ci": [
+     0.23979,
+     0.40325
+    ],
+    "share_above_0": 1.0
+   },
+   "false_alarms": {
+    "diff": 0.08876,
+    "ci": [
+     0.04093,
+     0.14185
+    ],
+    "share_above_0": 0.999
+   }
+  }
+ }
+}

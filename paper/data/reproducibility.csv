@@ -1,0 +1,22 @@
+item,value,note,sources
+final test: command,PYTHONPATH=. .venv/bin/python -m pipeline.final_test score --frozen results/pipeline-final/frozen.json --i-have-approval,"run once, on 2 Dec 2026",
+final test: code commit (recorded by the run),b6d971a0c4a2c2b3a60740ae6b17289f5bdb278e,development repository,value=results/pipeline-final/metrics.json@uncommitted:commit
+final test: tree clean (recorded by the run),true,,value=results/pipeline-final/metrics.json@uncommitted:tree_clean
+final test: results commit,2a80ce4,development repository,
+frozen settings: commits that wrote frozen.json,"bf3aad0 Part 7: the scoring code, checked on the training predictions; 3065860 Part 7: every model's predictions for the final test, checked on training; b6d971a Part 7: bar 1's latest-message card flags at a threshold for first crossing",development repository: scoring code and frozen settings; every model's predictions; bar 1's first-crossing threshold,
+pass bars: commit,d362a0a,development repository; written before any test score (docs/preregistration.md),
+pass bars: bar 1 clarification commit,b6d971a,development repository; before any test score (docs/preregistration.md),
+test labels: commit and reader version,d0deae4; d1v3-d4dc8370dc2b,"commit in the development repository; re-asks: d1r1-0b68af47b759, d1r2-c64de57822d7",
+reader model and prompt version,gpt-6-luna; d1v3-d4dc8370dc2b,frozen wording v3 (pipeline/label_runs.py),
+Opus judge model,the Opus subagent model (default effort),exact model identifier recorded in the git-ignored data/pipeline/opus/*/model.json (results/pipeline-labels/README.md),
+Monte Carlo: draws per conversation,1000,,value=results/pipeline-final/frozen.json@uncommitted:design/n_draws
+Monte Carlo: seed,0,"numpy default_rng([seed, conversation id]) per conversation (pipeline/uncertainty.py rng_for)",value=results/pipeline-final/frozen.json@uncommitted:design/seed
+paired bootstrap: resamples,1000,"the paired bootstrap of pipeline/metrics.py (bootstrap_preds), the same resamples for every model; 95% intervals from the 2.5th and 97.5th percentiles",value=pipeline/config.py@uncommitted:N_BOOT
+paired bootstrap: seed,0,"numpy default_rng(0), resampling conversations with replacement",value=pipeline/config.py@uncommitted:SEED
+folds: number and seed,"5 folds, seed 0 (pipeline/config.py N_FOLDS, SEED)",,
+folds: fingerprint,b38e3caf581ce051,"208 conversations per fold, 1,040 training conversations",value=tests/test_data_labels.py@uncommitted:test_real_folds_are_pinned
+points bound,5,"points in [-5, 5]",value=pipeline/config.py@uncommitted:BOUND
+feature filter,0.01,features on in < 1% or > 99% of the training conversations are dropped,value=pipeline/config.py@uncommitted:MIN_RATE
+RiskSLIM: time limit and cores,"5 minutes, one CPLEX core per solve",results/pipeline-concepts/README.md,
+RiskSLIM: code,risk-slim at b767a5e,results/pipeline-concepts/README.md,
+test set,"360 conversations (191 malicious, 169 benign), annotated_test.json, human labels (majority of 3 annotators)",,

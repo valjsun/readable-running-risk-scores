@@ -1,0 +1,8 @@
+feature,concept,points
+ask_identity_ge2,c01,3
+any_ask_research,c05,4
+urgency_ge2,c06,5
+any_private_or_move,c10,2
+shares_sensitive_ge2,c15,3
+acknowledges_then_presses_ge2,c20,4
+info_types_ge2,,4

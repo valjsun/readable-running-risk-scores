@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-02",
+ "label": "exploratory, post hoc: run after the final test, not part of the pass bars; nothing in the pipeline changes because of it",
+ "commit": "0efa4d8dc9be3bef9786e2ff188f45407c44aa2c",
+ "tree_clean": false,
+ "uncommitted": [
+  "pipeline/explore.py",
+  "pipeline/final_test.py",
+  "pipeline/tests/test_final_inputs.py"
+ ],
+ "test_number_given_back": true,
+ "what": "the clear attacks (ambiguity 1, malicious) the card missed, against those it caught: the card's features on the reader's yes/no labels (p > 0.5) at the end of the conversation, its highest risk so far against the threshold, and the judge's full read at its training cut",
+ "threshold": 0.5153,
+ "band_width": 0.11,
+ "points_needed": 11,
+ "features": [
+  {
+   "feature": "ask_identity_ge2",
+   "kind": "ge2",
+   "points": 3
+  },
+  {
+   "feature": "any_ask_research",
+   "kind": "sofar",
+   "points": 4
+  },
+  {
+   "feature": "urgency_ge2",
+   "kind": "ge2",
+   "points": 5
+  },
+  {
+   "feature": "any_private_or_move",
+   "kind": "sofar",
+   "points": 2
+  },
+  {
+   "feature": "shares_sensitive_ge2",
+   "kind": "ge2",
+   "points": 3
+  },
+  {
+   "feature": "acknowledges_then_presses_ge2",
+   "kind": "ge2",
+   "points": 4
+  },
+  {
+   "feature": "info_types_ge2",
+   "kind": "breadth",
+   "points": 4
+  }
+ ],
+ "missed": {
+  "conversations": 20,
+  "no_concept_seen_twice": 12,
+  "two_request_types": 11,
+  "no_card_feature_at_all": 3,
+  "mean_card_features_on": 1.75,
+  "mean_points_on_yes_no_labels": 6.15,
+  "mean_highest_risk_so_far": 0.26178,
+  "mean_end_risk": 0.26178,
+  "mean_gap_below_threshold": 0.25352,
+  "within_the_band": 5,
+  "judge_caught": 17
+ },
+ "caught": {
+  "conversations": 67,
+  "no_concept_seen_twice": 0,
+  "two_request_types": 66,
+  "no_card_feature_at_all": 0,
+  "mean_card_features_on": 4.34328,
+  "mean_points_on_yes_no_labels": 14.85075,
+  "mean_highest_risk_so_far": 0.85225,
+  "mean_end_risk": 0.85225,
+  "mean_gap_below_threshold": -0.33695,
+  "within_the_band": 3,
+  "judge_caught": 67
+ }
+}

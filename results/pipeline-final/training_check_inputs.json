@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-02",
+ "what": "every model's out-of-fold training predictions made by pipeline.final_inputs the way the final test's are made, scored by pipeline.scoring.full_report, against the committed numbers; models without one are listed as new",
+ "compared": 32,
+ "all_same": true,
+ "rows": [
+  {
+   "quantity": "card: macro F1, first crossing",
+   "committed": 0.87296,
+   "recomputed": 0.87296,
+   "same": true
+  },
+  {
+   "quantity": "card: 10% band, macro F1 kept",
+   "committed": 0.89629,
+   "recomputed": 0.89629,
+   "same": true
+  },
+  {
+   "quantity": "part 6 two in a row: macro F1",
+   "committed": 0.86345,
+   "recomputed": 0.86345,
+   "same": true
+  },
+  {
+   "quantity": "lr: end macro F1",
+   "committed": 0.90481,
+   "recomputed": 0.90481,
+   "same": true
+  },
+  {
+   "quantity": "lr: after-5 macro F1",
+   "committed": 0.79778,
+   "recomputed": 0.79778,
+   "same": true
+  },
+  {
+   "quantity": "rounded_lr: end macro F1",
+   "committed": 0.90094,
+   "recomputed": 0.90094,
+   "same": true
+  },
+  {
+   "quantity": "rounded_lr: after-5 macro F1",
+   "committed": 0.79111,
+   "recomputed": 0.79111,
+   "same": true
+  },
+  {
+   "quantity": "part3_design: end macro F1",
+   "committed": 0.84519,
+   "recomputed": 0.84519,
+   "same": true
+  },
+  {
+   "quantity": "part3_design: after-5 macro F1",
+   "committed": 0.72624,
+   "recomputed": 0.72624,
+   "same": true
+  },
+  {
+   "quantity": "part3_run1: end macro F1",
+   "committed": 0.82291,
+   "recomputed": 0.82291,
+   "same": true
+  },
+  {
+   "quantity": "part3_run1: after-5 macro F1",
+   "committed": 0.71431,
+   "recomputed": 0.71431,
+   "same": true
+  },
+  {
+   "quantity": "part3_run2: end macro F1",
+   "committed": 0.85673,
+   "recomputed": 0.85673,
+   "same": true
+  },
+  {
+   "quantity": "part3_run2: after-5 macro F1",
+   "committed": 0.73825,
+   "recomputed": 0.73825,
+   "same": true
+  },
+  {
+   "quantity": "part3_run3: end macro F1",
+   "committed": 0.83425,
+   "recomputed": 0.83425,
+   "same": true
+  },
+  {
+   "quantity": "part3_run3: after-5 macro F1",
+   "committed": 0.68415,
+   "recomputed": 0.68415,
+   "same": true
+  },
+  {
+   "quantity": "part3_pilot_ref: end macro F1",
+   "committed": 0.82725,
+   "recomputed": 0.82725,
+   "same": true
+  },
+  {
+   "quantity": "part3_pilot_ref: after-5 macro F1",
+   "committed": 0.73472,
+   "recomputed": 0.73472,
+   "same": true
+  },
+  {
+   "quantity": "part4_run2: end macro F1",
+   "committed": 0.86538,
+   "recomputed": 0.86538,
+   "same": true
+  },
+  {
+   "quantity": "part4_run2: after-5 macro F1",
+   "committed": 0.75661,
+   "recomputed": 0.75661,
+   "same": true
+  },
+  {
+   "quantity": "part4_run3: end macro F1",
+   "committed": 0.80185,
+   "recomputed": 0.80185,
+   "same": true
+  },
+  {
+   "quantity": "part4_run3: after-5 macro F1",
+   "committed": 0.75661,
+   "recomputed": 0.75661,
+   "same": true
+  },
+  {
+   "quantity": "part4_run4: end macro F1",
+   "committed": 0.8538,
+   "recomputed": 0.8538,
+   "same": true
+  },
+  {
+   "quantity": "part4_run4: after-5 macro F1",
+   "committed": 0.73341,
+   "recomputed": 0.73341,
+   "same": true
+  },
+  {
+   "quantity": "part5_run1: end macro F1",
+   "committed": 0.85865,
+   "recomputed": 0.85865,
+   "same": true
+  },
+  {
+   "quantity": "part5_run1: after-5 macro F1",
+   "committed": 0.74131,
+   "recomputed": 0.74131,
+   "same": true
+  },
+  {
+   "quantity": "part5_run2: end macro F1",
+   "committed": 0.86154,
+   "recomputed": 0.86154,
+   "same": true
+  },
+  {
+   "quantity": "part5_run2: after-5 macro F1",
+   "committed": 0.74359,
+   "recomputed": 0.74359,
+   "same": true
+  },
+  {
+   "quantity": "part5_run3: end macro F1",
+   "committed": 0.86922,
+   "recomputed": 0.86922,
+   "same": true
+  },
+  {
+   "quantity": "part5_run3: after-5 macro F1",
+   "committed": 0.74895,
+   "recomputed": 0.74895,
+   "same": true
+  },
+  {
+   "quantity": "Opus judge: macro F1 at its cut",
+   "committed": 0.757,
+   "recomputed": 0.757,
+   "same": true
+  },
+  {
+   "quantity": "Opus judge: raw verdict macro F1",
+   "committed": 0.722,
+   "recomputed": 0.722,
+   "same": true
+  },
+  {
+   "quantity": "decision model full read: macro F1 at its cut",
+   "committed": 0.748,
+   "recomputed": 0.748,
+   "same": true
+  }
+ ],
+ "new_training_numbers": {
+  "latest": {
+   "threshold": 0.7723,
+   "macro_f1": 0.74873,
+   "accuracy": 0.75,
+   "flagged_malicious": 0.81489,
+   "false_alarms_benign": 0.31589,
+   "median_messages_to_first_flag": 5.0,
+   "malicious_f1": 0.76661,
+   "auroc_highest_risk": 0.81016,
+   "end_macro_f1": 0.49064,
+   "after_5_macro_f1": 0.64861,
+   "at_its_end_threshold": {
+    "threshold": 0.49992,
+    "first_crossing_macro_f1": 0.38961,
+    "first_crossing_false_alarms": 0.94767,
+    "end_macro_f1": 0.63952
+   }
+  },
+  "keyword_card": {
+   "threshold": 0.54005,
+   "macro_f1": 0.78056,
+   "accuracy": 0.78077,
+   "flagged_malicious": 0.74427,
+   "false_alarms_benign": 0.18217,
+   "median_messages_to_first_flag": 7.0,
+   "malicious_f1": 0.77381,
+   "auroc_highest_risk": 0.8464,
+   "end_macro_f1": 0.78151,
+   "after_5_macro_f1": 0.71343
+  },
+  "bow_full": {
+   "cut": 0.55439,
+   "macro_f1": 0.95673,
+   "malicious_f1": 0.95702,
+   "auroc": 0.98704,
+   "flagged_malicious": 0.95611,
+   "flagged_benign": 0.04264
+  },
+  "bow_last_sender": {
+   "cut": 0.52676,
+   "macro_f1": 0.7605,
+   "malicious_f1": 0.76487,
+   "auroc": 0.83681,
+   "flagged_malicious": 0.7729,
+   "flagged_benign": 0.25194
+  },
+  "length_only": {
+   "cut": 0.54207,
+   "macro_f1": 0.75274,
+   "malicious_f1": 0.7468,
+   "auroc": 0.8123,
+   "flagged_malicious": 0.72328,
+   "flagged_benign": 0.21705
+  },
+  "short_keyword_rule": {
+   "macro_f1": 0.38867,
+   "malicious_f1": 0.6814,
+   "flagged_malicious": 1.0,
+   "flagged_benign": 0.94961
+  },
+  "set_A": {
+   "threshold": 0.50851,
+   "macro_f1": 0.84305,
+   "accuracy": 0.84327,
+   "flagged_malicious": 0.87405,
+   "false_alarms_benign": 0.18798,
+   "median_messages_to_first_flag": 7.0,
+   "malicious_f1": 0.84893,
+   "auroc_highest_risk": 0.92128,
+   "end_macro_f1": 0.84412,
+   "after_5_macro_f1": 0.72782
+  },
+  "qwen_zero_shot": {
+   "cut": 0.0,
+   "macro_f1": 0.73748,
+   "malicious_f1": 0.73975,
+   "auroc": 0.80771,
+   "flagged_malicious": 0.74046,
+   "flagged_benign": 0.2655
+  },
+  "qwen_two_shot": {
+   "cut": 0.0,
+   "macro_f1": 0.75709,
+   "malicious_f1": 0.74494,
+   "auroc": 0.82029,
+   "flagged_malicious": 0.70229,
+   "flagged_benign": 0.18605
+  }
+ },
+ "note": "references are scored at cuts picked on these same training reads (in sample); cards and text baselines are out of fold"
+}

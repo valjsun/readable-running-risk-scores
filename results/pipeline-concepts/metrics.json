@@ -1,0 +1,590 @@
+{
+ "date": "2026-12-01",
+ "split": "training conversations only (shared 5-fold split)",
+ "setup": {
+  "run": "p1_opus",
+  "config": {
+   "concept_set": "B",
+   "reader": "opus",
+   "train_labels": "opus",
+   "predict": "hard",
+   "graded_vague": false,
+   "memory": "design",
+   "solver": "riskslim",
+   "one_per_concept": true,
+   "signs": true,
+   "alarm": "first_crossing",
+   "abstain": true,
+   "n_draws": 1000,
+   "seed": 0
+  },
+  "labels": "final Opus labels, to learn from and to predict with",
+  "settings": [
+   3,
+   5,
+   7
+  ],
+  "margin": 0.01,
+  "jobs": 4,
+  "n_boot": 1000
+ },
+ "runs": {
+  "B": {
+   "concepts": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c22"
+   ],
+   "setting": 7,
+   "auroc_by_setting": {
+    "3": 0.85971,
+    "5": 0.90651,
+    "7": 0.92419
+   },
+   "threshold_end": 0.56582,
+   "threshold_5": 0.14535,
+   "end": {
+    "macro_f1": 0.85369,
+    "malicious_f1": 0.84891,
+    "auroc": 0.92419,
+    "brier": 0.10791,
+    "ece": 0.02855,
+    "flag_rate": 0.46346
+   },
+   "after_5": {
+    "macro_f1": 0.74298,
+    "malicious_f1": 0.73433,
+    "auroc": 0.81275,
+    "brier": 0.26854,
+    "ece": 0.2768,
+    "flag_rate": 0.4625
+   },
+   "alarm": {
+    "rule": "first_crossing",
+    "flagged_share_malicious": 0.82252,
+    "flagged_share_benign": 0.11434,
+    "median_first_flag_malicious": 7.0
+   },
+   "abstain": {
+    "width": 0.07962,
+    "deferred_share": 0.10673
+   },
+   "riskslim_fits": {
+    "fits": 15,
+    "size_limit_not_binding": 0,
+    "intercept_at_range_end": 0,
+    "max_gap": 0.48768
+   },
+   "wall_s": 679.2
+  },
+  "B+d_promises_own_proof_later": {
+   "concepts": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c22",
+    "d_promises_own_proof_later"
+   ],
+   "setting": 7,
+   "auroc_by_setting": {
+    "3": 0.85971,
+    "5": 0.90651,
+    "7": 0.92419
+   },
+   "threshold_end": 0.56582,
+   "threshold_5": 0.14535,
+   "end": {
+    "macro_f1": 0.85369,
+    "malicious_f1": 0.84891,
+    "auroc": 0.92419,
+    "brier": 0.10791,
+    "ece": 0.02855,
+    "flag_rate": 0.46346
+   },
+   "after_5": {
+    "macro_f1": 0.74298,
+    "malicious_f1": 0.73433,
+    "auroc": 0.81275,
+    "brier": 0.26854,
+    "ece": 0.2768,
+    "flag_rate": 0.4625
+   },
+   "alarm": {
+    "rule": "first_crossing",
+    "flagged_share_malicious": 0.82252,
+    "flagged_share_benign": 0.11434,
+    "median_first_flag_malicious": 7.0
+   },
+   "abstain": {
+    "width": 0.07962,
+    "deferred_share": 0.10673
+   },
+   "riskslim_fits": {
+    "fits": 15,
+    "size_limit_not_binding": 0,
+    "intercept_at_range_end": 0,
+    "max_gap": 0.48711
+   },
+   "wall_s": 681.5
+  },
+  "B+d_audience_appeal_reason": {
+   "concepts": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c22",
+    "d_audience_appeal_reason"
+   ],
+   "setting": 7,
+   "auroc_by_setting": {
+    "3": 0.85971,
+    "5": 0.90651,
+    "7": 0.91771
+   },
+   "threshold_end": 0.56582,
+   "threshold_5": 0.15627,
+   "end": {
+    "macro_f1": 0.84416,
+    "malicious_f1": 0.84086,
+    "auroc": 0.91771,
+    "brier": 0.11397,
+    "ece": 0.02896,
+    "flag_rate": 0.475
+   },
+   "after_5": {
+    "macro_f1": 0.74911,
+    "malicious_f1": 0.73415,
+    "auroc": 0.80423,
+    "brier": 0.26077,
+    "ece": 0.26145,
+    "flag_rate": 0.43654
+   },
+   "alarm": {
+    "rule": "first_crossing",
+    "flagged_share_malicious": 0.82252,
+    "flagged_share_benign": 0.13566,
+    "median_first_flag_malicious": 6.0
+   },
+   "abstain": {
+    "width": 0.07962,
+    "deferred_share": 0.11346
+   },
+   "riskslim_fits": {
+    "fits": 15,
+    "size_limit_not_binding": 0,
+    "intercept_at_range_end": 0,
+    "max_gap": 0.47595
+   },
+   "wall_s": 678.9
+  },
+  "A": {
+   "concepts": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15"
+   ],
+   "setting": 7,
+   "auroc_by_setting": {
+    "3": 0.86453,
+    "5": 0.90415,
+    "7": 0.91392
+   },
+   "threshold_end": 0.56411,
+   "threshold_5": 0.21864,
+   "end": {
+    "macro_f1": 0.83942,
+    "malicious_f1": 0.83833,
+    "auroc": 0.91392,
+    "brier": 0.11806,
+    "ece": 0.03677,
+    "flag_rate": 0.48942
+   },
+   "after_5": {
+    "macro_f1": 0.71645,
+    "malicious_f1": 0.67637,
+    "auroc": 0.78704,
+    "brier": 0.23887,
+    "ece": 0.22168,
+    "flag_rate": 0.35481
+   },
+   "alarm": {
+    "rule": "first_crossing",
+    "flagged_share_malicious": 0.84924,
+    "flagged_share_benign": 0.1938,
+    "median_first_flag_malicious": 6.0
+   },
+   "abstain": {
+    "width": 0.11343,
+    "deferred_share": 0.12692
+   },
+   "riskslim_fits": {
+    "fits": 15,
+    "size_limit_not_binding": 0,
+    "intercept_at_range_end": 0,
+    "max_gap": 0.45466
+   },
+   "wall_s": 453.1
+  }
+ },
+ "round3": {
+  "base_macro_f1": 0.85369,
+  "candidates": {
+   "d_promises_own_proof_later": {
+    "macro_f1": 0.85369,
+    "gain": 0.0
+   },
+   "d_audience_appeal_reason": {
+    "macro_f1": 0.84416,
+    "gain": -0.00953
+   }
+  },
+  "passing": [],
+  "both": null,
+  "admitted": []
+ },
+ "choice": {
+  "macro_f1": {
+   "A": 0.83942,
+   "B": 0.85369
+  },
+  "c_equals_b": true,
+  "chosen": "B"
+ },
+ "bootstrap": {
+  "B - A": {
+   "macro_f1_end": {
+    "diff": 0.01427,
+    "ci": [
+     -0.00619,
+     0.03471
+    ],
+    "share_above_0": 0.917
+   },
+   "auroc_end": {
+    "diff": 0.01028,
+    "ci": [
+     -0.00196,
+     0.02424
+    ],
+    "share_above_0": 0.951
+   },
+   "macro_f1_5msgs": {
+    "diff": 0.02653,
+    "ci": [
+     -0.00312,
+     0.05559
+    ],
+    "share_above_0": 0.962
+   },
+   "auroc_5msgs": {
+    "diff": 0.02571,
+    "ci": [
+     -0.00066,
+     0.05015
+    ],
+    "share_above_0": 0.974
+   }
+  },
+  "B+d_promises_own_proof_later - B": {
+   "macro_f1_end": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "share_above_0": 0.0
+   },
+   "auroc_end": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "share_above_0": 0.0
+   },
+   "macro_f1_5msgs": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "share_above_0": 0.0
+   },
+   "auroc_5msgs": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "share_above_0": 0.0
+   }
+  },
+  "B+d_audience_appeal_reason - B": {
+   "macro_f1_end": {
+    "diff": -0.00953,
+    "ci": [
+     -0.02482,
+     0.00436
+    ],
+    "share_above_0": 0.083
+   },
+   "auroc_end": {
+    "diff": -0.00648,
+    "ci": [
+     -0.01312,
+     -0.00036
+    ],
+    "share_above_0": 0.019
+   },
+   "macro_f1_5msgs": {
+    "diff": 0.00613,
+    "ci": [
+     -0.01076,
+     0.0234
+    ],
+    "share_above_0": 0.767
+   },
+   "auroc_5msgs": {
+    "diff": -0.00851,
+    "ci": [
+     -0.02027,
+     0.00376
+    ],
+    "share_above_0": 0.08
+   }
+  }
+ },
+ "reliability": {
+  "A": {
+   "vague": [
+    "c06",
+    "c08",
+    "c09",
+    "c10",
+    "c11"
+   ],
+   "card_concepts": [
+    "c01",
+    "c05",
+    "c06",
+    "c07",
+    "c10",
+    "c14",
+    "c15"
+   ],
+   "card_vague": [
+    "c06",
+    "c10"
+   ]
+  },
+  "B": {
+   "vague": [
+    "c06",
+    "c08",
+    "c09",
+    "c10",
+    "c11",
+    "c22"
+   ],
+   "card_concepts": [
+    "c01",
+    "c05",
+    "c10",
+    "c15",
+    "c19",
+    "c20",
+    "c22"
+   ],
+   "card_vague": [
+    "c10",
+    "c22"
+   ]
+  }
+ },
+ "final_cards": {
+  "A": {
+   "name": "A",
+   "fingerprint": "ece8c04d9173",
+   "size": 7,
+   "features_offered": 77,
+   "wall_s": 314.4,
+   "intercept": -7.0,
+   "multiplier": 1.31381,
+   "certificate": {
+    "status": "time limit exceeded",
+    "gap": 0.07405,
+    "loss": 0.33933,
+    "objective": 0.33934,
+    "run_time_s": 300.12,
+    "wall_time_s": 300.75,
+    "nodes": 555429,
+    "cuts": 1914,
+    "size_limit_binds": true,
+    "intercept_binds": false
+   },
+   "points": [
+    {
+     "feature": "any_ask_identity",
+     "concept": "c01",
+     "points": 2
+    },
+    {
+     "feature": "any_ask_research",
+     "concept": "c05",
+     "points": 3
+    },
+    {
+     "feature": "any_urgency",
+     "concept": "c06",
+     "points": 3
+    },
+    {
+     "feature": "flattery_last5",
+     "concept": "c07",
+     "points": 2
+    },
+    {
+     "feature": "any_private_or_move",
+     "concept": "c10",
+     "points": 3
+    },
+    {
+     "feature": "any_hesitates",
+     "concept": "c14",
+     "points": 3
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "concept": "c15",
+     "points": 3
+    }
+   ]
+  },
+  "B": {
+   "name": "B",
+   "fingerprint": "87867324d31c",
+   "size": 7,
+   "features_offered": 109,
+   "wall_s": 312.8,
+   "intercept": -4.0,
+   "multiplier": 1.2803,
+   "certificate": {
+    "status": "time limit exceeded",
+    "gap": 0.51651,
+    "loss": 0.33939,
+    "objective": 0.3394,
+    "run_time_s": 300.06,
+    "wall_time_s": 300.64,
+    "nodes": 245966,
+    "cuts": 4206,
+    "size_limit_binds": true,
+    "intercept_binds": false
+   },
+   "points": [
+    {
+     "feature": "any_ask_identity",
+     "concept": "c01",
+     "points": 2
+    },
+    {
+     "feature": "any_ask_research",
+     "concept": "c05",
+     "points": 3
+    },
+    {
+     "feature": "any_private_or_move",
+     "concept": "c10",
+     "points": 1
+    },
+    {
+     "feature": "shares_sensitive_ge2",
+     "concept": "c15",
+     "points": 3
+    },
+    {
+     "feature": "reassures_ge2",
+     "concept": "c19",
+     "points": 2
+    },
+    {
+     "feature": "any_acknowledges_then_presses",
+     "concept": "c20",
+     "points": 3
+    },
+    {
+     "feature": "any_asks_what_needed",
+     "concept": "c22",
+     "points": -2
+    }
+   ]
+  }
+ },
+ "cross_validation_hours": 0.69
+}

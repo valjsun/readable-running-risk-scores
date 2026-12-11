@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-02",
+ "what": "the decision model's concept labels for the 4,149 test messages (counts and spend only; no test metric)",
+ "command": "python -m pipeline.final_test test-labels --test-labels-approved --send",
+ "messages": 4149,
+ "version": "d1v3-d4dc8370dc2b",
+ "cap_usd": 1.5,
+ "spent_before": 0.0,
+ "pass": {
+  "sent": true,
+  "stopped": null,
+  "calls_done": 4149,
+  "calls": 4149,
+  "errors": 0,
+  "messages_with_refusals": 0,
+  "usd": 1.067189
+ },
+ "borderline": {
+  "answers": 1425,
+  "of_answers": 49728,
+  "messages": 1133,
+  "runs": [
+   {
+    "version": "d1r1-0b68af47b759",
+    "run": {
+     "sent": true,
+     "stopped": null,
+     "calls_done": 1133,
+     "calls": 1133,
+     "errors": 0,
+     "messages_with_refusals": 0,
+     "usd": 0.044699
+    }
+   },
+   {
+    "version": "d1r2-c64de57822d7",
+    "run": {
+     "sent": true,
+     "stopped": null,
+     "calls_done": 1133,
+     "calls": 1133,
+     "errors": 0,
+     "messages_with_refusals": 0,
+     "usd": 0.044501
+    }
+   }
+  ]
+ },
+ "labels": 49728,
+ "labelled_messages": 4149,
+ "refusal_rate": 0.0,
+ "averaged": 1425,
+ "spent": 1.156388
+}

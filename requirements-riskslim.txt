@@ -1,0 +1,15 @@
+# The RiskSLIM environment: Python 3.12 (the results were made with 3.12.3), with CPLEX. RiskSLIM needs NumPy 1.x,
+# so it runs apart from the pipeline, called by pipeline/card.py through pipeline/riskslim_worker.py. CPLEX comes
+# from PyPI (the free Community Edition, which limits problem size; the cards here fit within it). RiskSLIM itself
+# is a source checkout at b767a5e; the full recipe is in the README.
+cplex==22.2.0.0
+cython==3.0.12
+numpy==1.26.4
+pandas==2.2.3
+prettytable==3.19.0
+python-dateutil==4.0.0
+pytz==2026.6
+scipy==1.14.1
+setuptools==84.2.1
+tzdata==2026.6
+wcwidth==0.9.5

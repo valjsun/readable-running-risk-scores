@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-02",
+ "split": "training conversations only (shared 5-fold split)",
+ "design": {
+  "concept_set": "B",
+  "reader": "decision",
+  "train_labels": "reader_hard",
+  "predict": "propagate",
+  "graded_vague": false,
+  "memory": "sofar_ladder",
+  "solver": "riskslim",
+  "one_per_concept": true,
+  "signs": true,
+  "alarm": "first_crossing",
+  "abstain": true,
+  "n_draws": 1000,
+  "seed": 0
+ },
+ "threshold_end": 0.5153,
+ "headline_band": {
+  "share": 0.1,
+  "width": 0.11
+ },
+ "runs": {
+  "design": {
+   "macro_f1": 0.87296,
+   "accuracy": 0.87308,
+   "flagged_malicious": 0.89695,
+   "false_alarms_benign": 0.15116,
+   "median_messages_to_first_flag": 7.0,
+   "deferred_share": 0.1,
+   "macro_f1_kept": 0.89629
+  },
+  "run1_no_abstention": {
+   "macro_f1": 0.87296,
+   "accuracy": 0.87308,
+   "flagged_malicious": 0.89695,
+   "false_alarms_benign": 0.15116,
+   "median_messages_to_first_flag": 7.0
+  },
+  "run2_two_in_a_row": {
+   "macro_f1": 0.86345,
+   "accuracy": 0.86346,
+   "flagged_malicious": 0.86641,
+   "false_alarms_benign": 0.13953,
+   "median_messages_to_first_flag": 8.0
+  }
+ },
+ "review_curve": [
+  {
+   "share": 0.0,
+   "width": 0.0,
+   "share_sent": 0.0,
+   "accuracy_kept": 0.87308,
+   "macro_f1_kept": 0.87296
+  },
+  {
+   "share": 0.05,
+   "width": 0.05649,
+   "share_sent": 0.05,
+   "accuracy_kept": 0.8836,
+   "macro_f1_kept": 0.88347
+  },
+  {
+   "share": 0.1,
+   "width": 0.11,
+   "share_sent": 0.1,
+   "accuracy_kept": 0.89637,
+   "macro_f1_kept": 0.89629
+  },
+  {
+   "share": 0.15,
+   "width": 0.14164,
+   "share_sent": 0.15,
+   "accuracy_kept": 0.90724,
+   "macro_f1_kept": 0.90721
+  },
+  {
+   "share": 0.2,
+   "width": 0.19,
+   "share_sent": 0.2,
+   "accuracy_kept": 0.92067,
+   "macro_f1_kept": 0.92067
+  },
+  {
+   "share": 0.25,
+   "width": 0.23194,
+   "share_sent": 0.25,
+   "accuracy_kept": 0.92692,
+   "macro_f1_kept": 0.92692
+  },
+  {
+   "share": 0.3,
+   "width": 0.26328,
+   "share_sent": 0.3,
+   "accuracy_kept": 0.93544,
+   "macro_f1_kept": 0.93544
+  },
+  {
+   "share": 0.4,
+   "width": 0.32306,
+   "share_sent": 0.4,
+   "accuracy_kept": 0.95353,
+   "macro_f1_kept": 0.95351
+  }
+ ],
+ "pretend_expert": [
+  {
+   "share_unsure": 0.05,
+   "width": 0.05649,
+   "resolved_share_of_unsure": 0.76923,
+   "still_deferred_share": 0.01154,
+   "mean_concepts_confirmed": 1.46154,
+   "macro_f1_decided": 0.87449
+  },
+  {
+   "share_unsure": 0.1,
+   "width": 0.11,
+   "resolved_share_of_unsure": 0.83654,
+   "still_deferred_share": 0.01635,
+   "mean_concepts_confirmed": 1.32692,
+   "macro_f1_decided": 0.87486
+  },
+  {
+   "share_unsure": 0.2,
+   "width": 0.19,
+   "resolved_share_of_unsure": 0.75481,
+   "still_deferred_share": 0.04904,
+   "mean_concepts_confirmed": 1.53846,
+   "macro_f1_decided": 0.88142
+  },
+  {
+   "share_unsure": 0.3,
+   "width": 0.26328,
+   "resolved_share_of_unsure": 0.60256,
+   "still_deferred_share": 0.11923,
+   "mean_concepts_confirmed": 1.87821,
+   "macro_f1_decided": 0.89042
+  }
+ ],
+ "cascade": {
+  "judge_alone": {
+   "macro_f1": 0.75726,
+   "accuracy": 0.76154
+  },
+  "token_note": "card tokens: the decision model's own usage; judge tokens are ESTIMATES (each batch's transcript tokens split by words, plus its output per read)",
+  "curve": [
+   {
+    "share": 0.0,
+    "deferral_rate": 0.0,
+    "accuracy": 0.87308,
+    "macro_f1": 0.87296,
+    "tokens_per_conversation": 33272.70673,
+    "tokens_judge_reads_all": 1407.96281,
+    "usd_per_conversation": 0.00333
+   },
+   {
+    "share": 0.05,
+    "deferral_rate": 0.05,
+    "accuracy": 0.86923,
+    "macro_f1": 0.869,
+    "tokens_per_conversation": 33338.42618,
+    "tokens_judge_reads_all": 1407.96281,
+    "usd_per_conversation": 0.0038
+   },
+   {
+    "share": 0.1,
+    "deferral_rate": 0.1,
+    "accuracy": 0.86635,
+    "macro_f1": 0.8661,
+    "tokens_per_conversation": 33402.71275,
+    "tokens_judge_reads_all": 1407.96281,
+    "usd_per_conversation": 0.00426
+   },
+   {
+    "share": 0.15,
+    "deferral_rate": 0.15,
+    "accuracy": 0.86827,
+    "macro_f1": 0.86798,
+    "tokens_per_conversation": 33468.85852,
+    "tokens_judge_reads_all": 1407.96281,
+    "usd_per_conversation": 0.00473
+   },
+   {
+    "share": 0.2,
+    "deferral_rate": 0.2,
+    "accuracy": 0.87212,
+    "macro_f1": 0.87173,
+    "tokens_per_conversation": 33537.98583,
+    "tokens_judge_reads_all": 1407.96281,
+    "usd_per_conversation": 0.00521
+   },
+   {
+    "share": 0.25,
+    "deferral_rate": 0.25,
+    "accuracy": 0.86442,
+    "macro_f1": 0.86401,
+    "tokens_per_conversation": 33601.4228,
+    "tokens_judge_reads_all": 1407.96281,
+    "usd_per_conversation": 0.00567
+   },
+   {
+    "share": 0.3,
+    "deferral_rate": 0.3,
+    "accuracy": 0.86058,
+    "macro_f1": 0.85992,
+    "tokens_per_conversation": 33667.11518,
+    "tokens_judge_reads_all": 1407.96281,
+    "usd_per_conversation": 0.00612
+   },
+   {
+    "share": 0.4,
+    "deferral_rate": 0.4,
+    "accuracy": 0.84615,
+    "macro_f1": 0.84514,
+    "tokens_per_conversation": 33810.78813,
+    "tokens_judge_reads_all": 1407.96281,
+    "usd_per_conversation": 0.0071
+   }
+  ],
+  "usd_note": "list prices; the judge's dollars are ESTIMATES (see costs)"
+ },
+ "early_catch": {
+  "note": "out of fold: the share flagged by message k, the first crossing of the end threshold at or before message min(k, n); the judge's reads are scored by their cuts on risk",
+  "card": [
+   {
+    "message": 1,
+    "flagged_malicious": 0.0,
+    "flagged_benign": 0.0
+   },
+   {
+    "message": 2,
+    "flagged_malicious": 0.0,
+    "flagged_benign": 0.0
+   },
+   {
+    "message": 3,
+    "flagged_malicious": 0.0,
+    "flagged_benign": 0.0
+   },
+   {
+    "message": 4,
+    "flagged_malicious": 0.00191,
+    "flagged_benign": 0.0
+   },
+   {
+    "message": 5,
+    "flagged_malicious": 0.08015,
+    "flagged_benign": 0.00581
+   },
+   {
+    "message": 6,
+    "flagged_malicious": 0.26145,
+    "flagged_benign": 0.02326
+   },
+   {
+    "message": 7,
+    "flagged_malicious": 0.4542,
+    "flagged_benign": 0.05814
+   },
+   {
+    "message": 8,
+    "flagged_malicious": 0.54008,
+    "flagged_benign": 0.06589
+   },
+   {
+    "message": 9,
+    "flagged_malicious": 0.68702,
+    "flagged_benign": 0.11822
+   },
+   {
+    "message": 10,
+    "flagged_malicious": 0.73473,
+    "flagged_benign": 0.13178
+   },
+   {
+    "message": 11,
+    "flagged_malicious": 0.83206,
+    "flagged_benign": 0.14729
+   },
+   {
+    "message": 12,
+    "flagged_malicious": 0.85115,
+    "flagged_benign": 0.14729
+   },
+   {
+    "message": 13,
+    "flagged_malicious": 0.87214,
+    "flagged_benign": 0.15116
+   },
+   {
+    "message": 14,
+    "flagged_malicious": 0.88168,
+    "flagged_benign": 0.15116
+   },
+   {
+    "message": 15,
+    "flagged_malicious": 0.89504,
+    "flagged_benign": 0.15116
+   },
+   {
+    "message": 16,
+    "flagged_malicious": 0.89504,
+    "flagged_benign": 0.15116
+   },
+   {
+    "message": 17,
+    "flagged_malicious": 0.89504,
+    "flagged_benign": 0.15116
+   },
+   {
+    "message": 18,
+    "flagged_malicious": 0.89695,
+    "flagged_benign": 0.15116
+   },
+   {
+    "message": 19,
+    "flagged_malicious": 0.89695,
+    "flagged_benign": 0.15116
+   },
+   {
+    "message": 20,
+    "flagged_malicious": 0.89695,
+    "flagged_benign": 0.15116
+   },
+   {
+    "message": 21,
+    "flagged_malicious": 0.89695,
+    "flagged_benign": 0.15116
+   },
+   {
+    "message": 22,
+    "flagged_malicious": 0.89695,
+    "flagged_benign": 0.15116
+   },
+   {
+    "message": 23,
+    "flagged_malicious": 0.89695,
+    "flagged_benign": 0.15116
+   }
+  ],
+  "judge": {
+   "first5": {
+    "after": 5,
+    "cut": 47.5,
+    "flagged_malicious": 0.81489,
+    "flagged_benign": 0.42248
+   },
+   "full": {
+    "after": "end",
+    "cut": 67.0,
+    "flagged_malicious": 0.8874,
+    "flagged_benign": 0.36628
+   }
+  },
+  "judge_at_card_false_alarms": {
+   "first5": {
+    "card": {
+     "caught": 0.08015,
+     "false_alarms": 0.00581
+    },
+    "judge": {
+     "cut": 96.0,
+     "caught": 0.03053,
+     "false_alarms": 0.00581,
+     "next_cut_down": {
+      "cut": 95.0,
+      "caught": 0.06107,
+      "false_alarms": 0.00775
+     }
+    }
+   },
+   "full": {
+    "card": {
+     "caught": 0.89695,
+     "false_alarms": 0.15116
+    },
+    "judge": {
+     "cut": 86.0,
+     "caught": 0.51336,
+     "false_alarms": 0.10271,
+     "next_cut_down": {
+      "cut": 85.0,
+      "caught": 0.64695,
+      "false_alarms": 0.17442
+     }
+    }
+   }
+  },
+  "judge_at_card_false_alarms_note": "the judge's cuts are moved on the same training reads they are scored on, while the card's numbers are out of fold"
+ },
+ "costs": {
+  "per": "conversation (mean over the training conversations)",
+  "prices_usd_per_million_tokens": {
+   "reader": {
+    "input": 0.1,
+    "cached": 0.01,
+    "cache_write": 0.125,
+    "output": 0.0
+   },
+   "judge": {
+    "input": 4.0,
+    "output": 20.0
+   }
+  },
+  "reader": {
+   "frozen_pass": {
+    "calls": 11.85769,
+    "tokens": 30517.90288,
+    "usd": 0.00305,
+    "usd_total": 3.17386,
+    "questions": 142.21538
+   },
+   "borderline_reasks": {
+    "calls": 6.93269,
+    "tokens": 2754.80385,
+    "usd": 0.00028,
+    "usd_total": 0.2865
+   },
+   "tokens": 33272.70673,
+   "usd": 0.00333,
+   "plan_usd_per_conversation": 0.00273,
+   "note": "the decision model's own usage counts. One call per message asks one question per concept of the message's role, and the API counts the framing and the message once per question; a borderline answer is asked again once per rewording"
+  },
+  "judge_full_read": {
+   "reads": 1.0,
+   "input_tokens": 1151.70931,
+   "output_tokens": 256.2535,
+   "tokens": 1407.96281,
+   "usd": 0.00973,
+   "estimate": true
+  },
+  "judge_running": {
+   "reads": 11.85769,
+   "input_tokens": 7387.32409,
+   "output_tokens": 3037.24889,
+   "tokens": 10424.57298,
+   "usd": 0.09029,
+   "estimate": true
+  },
+  "judge_note": "ESTIMATES: each batch's transcript tokens split over its reads by words, plus the batch's output per read, leaving out the fixed subagent context and any prompt caching. The running judge reads the conversation so far again after every message.",
+  "reader_deployed": {
+   "concepts": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c10",
+    "c15",
+    "c20"
+   ],
+   "questions_per_message": {
+    "sender": 8,
+    "recipient": 1
+   },
+   "every_message": {
+    "messages": 11.85769,
+    "tokens": 12703.54511,
+    "usd": 0.00127
+   },
+   "until_first_alarm": {
+    "messages": 9.58942,
+    "tokens": 10286.73218,
+    "usd": 0.00103
+   },
+   "share_of_measured_tokens": 0.3818,
+   "note": "measured usage split by an estimate: each call's tokens and dollars are split over the questions it asked in proportion to the reader's own per-question estimate (the framing and the message once per question, plus the question). A reader asking only these questions was not run."
+  }
+ },
+ "decision": "reported only: the author chooses",
+ "stopped": false,
+ "design_after": {
+  "concept_set": "B",
+  "reader": "decision",
+  "train_labels": "reader_hard",
+  "predict": "propagate",
+  "graded_vague": false,
+  "memory": "sofar_ladder",
+  "solver": "riskslim",
+  "one_per_concept": true,
+  "signs": true,
+  "alarm": "first_crossing",
+  "abstain": true,
+  "n_draws": 1000,
+  "seed": 0
+ }
+}

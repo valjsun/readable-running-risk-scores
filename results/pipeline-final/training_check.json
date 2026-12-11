@@ -1,0 +1,519 @@
+{
+ "date": "2026-12-02",
+ "what": "pipeline.scoring on the out-of-fold training predictions, against the committed parts 5 and 6 numbers (5 decimals)",
+ "frozen": "results/pipeline-final/frozen.json",
+ "compared": 85,
+ "all_same": true,
+ "rows": [
+  {
+   "quantity": "macro F1, first crossing, no abstention",
+   "committed": 0.87296,
+   "recomputed": 0.87296,
+   "same": true
+  },
+  {
+   "quantity": "malicious flagged",
+   "committed": 0.89695,
+   "recomputed": 0.89695,
+   "same": true
+  },
+  {
+   "quantity": "false alarms on benign",
+   "committed": 0.15116,
+   "recomputed": 0.15116,
+   "same": true
+  },
+  {
+   "quantity": "median messages to the first flag",
+   "committed": 7.0,
+   "recomputed": 7.0,
+   "same": true
+  },
+  {
+   "quantity": "10% band: share sent to a person",
+   "committed": 0.1,
+   "recomputed": 0.1,
+   "same": true
+  },
+  {
+   "quantity": "10% band: macro F1 on the conversations kept",
+   "committed": 0.89629,
+   "recomputed": 0.89629,
+   "same": true
+  },
+  {
+   "quantity": "first 5 messages: macro F1 at their own threshold",
+   "committed": 0.75096,
+   "recomputed": 0.75096,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 0%: share_sent",
+   "committed": 0.0,
+   "recomputed": 0.0,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 0%: macro_f1_kept",
+   "committed": 0.87296,
+   "recomputed": 0.87296,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 0%: accuracy_kept",
+   "committed": 0.87308,
+   "recomputed": 0.87308,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 5%: share_sent",
+   "committed": 0.05,
+   "recomputed": 0.05,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 5%: macro_f1_kept",
+   "committed": 0.88347,
+   "recomputed": 0.88347,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 5%: accuracy_kept",
+   "committed": 0.8836,
+   "recomputed": 0.8836,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 10%: share_sent",
+   "committed": 0.1,
+   "recomputed": 0.1,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 10%: macro_f1_kept",
+   "committed": 0.89629,
+   "recomputed": 0.89629,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 10%: accuracy_kept",
+   "committed": 0.89637,
+   "recomputed": 0.89637,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 15%: share_sent",
+   "committed": 0.15,
+   "recomputed": 0.15,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 15%: macro_f1_kept",
+   "committed": 0.90721,
+   "recomputed": 0.90721,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 15%: accuracy_kept",
+   "committed": 0.90724,
+   "recomputed": 0.90724,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 20%: share_sent",
+   "committed": 0.2,
+   "recomputed": 0.2,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 20%: macro_f1_kept",
+   "committed": 0.92067,
+   "recomputed": 0.92067,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 20%: accuracy_kept",
+   "committed": 0.92067,
+   "recomputed": 0.92067,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 25%: share_sent",
+   "committed": 0.25,
+   "recomputed": 0.25,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 25%: macro_f1_kept",
+   "committed": 0.92692,
+   "recomputed": 0.92692,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 25%: accuracy_kept",
+   "committed": 0.92692,
+   "recomputed": 0.92692,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 30%: share_sent",
+   "committed": 0.3,
+   "recomputed": 0.3,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 30%: macro_f1_kept",
+   "committed": 0.93544,
+   "recomputed": 0.93544,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 30%: accuracy_kept",
+   "committed": 0.93544,
+   "recomputed": 0.93544,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 40%: share_sent",
+   "committed": 0.4,
+   "recomputed": 0.4,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 40%: macro_f1_kept",
+   "committed": 0.95351,
+   "recomputed": 0.95351,
+   "same": true
+  },
+  {
+   "quantity": "review curve at 40%: accuracy_kept",
+   "committed": 0.95353,
+   "recomputed": 0.95353,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 1: flagged_malicious",
+   "committed": 0.0,
+   "recomputed": 0.0,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 1: flagged_benign",
+   "committed": 0.0,
+   "recomputed": 0.0,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 2: flagged_malicious",
+   "committed": 0.0,
+   "recomputed": 0.0,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 2: flagged_benign",
+   "committed": 0.0,
+   "recomputed": 0.0,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 3: flagged_malicious",
+   "committed": 0.0,
+   "recomputed": 0.0,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 3: flagged_benign",
+   "committed": 0.0,
+   "recomputed": 0.0,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 4: flagged_malicious",
+   "committed": 0.00191,
+   "recomputed": 0.00191,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 4: flagged_benign",
+   "committed": 0.0,
+   "recomputed": 0.0,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 5: flagged_malicious",
+   "committed": 0.08015,
+   "recomputed": 0.08015,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 5: flagged_benign",
+   "committed": 0.00581,
+   "recomputed": 0.00581,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 6: flagged_malicious",
+   "committed": 0.26145,
+   "recomputed": 0.26145,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 6: flagged_benign",
+   "committed": 0.02326,
+   "recomputed": 0.02326,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 7: flagged_malicious",
+   "committed": 0.4542,
+   "recomputed": 0.4542,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 7: flagged_benign",
+   "committed": 0.05814,
+   "recomputed": 0.05814,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 8: flagged_malicious",
+   "committed": 0.54008,
+   "recomputed": 0.54008,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 8: flagged_benign",
+   "committed": 0.06589,
+   "recomputed": 0.06589,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 9: flagged_malicious",
+   "committed": 0.68702,
+   "recomputed": 0.68702,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 9: flagged_benign",
+   "committed": 0.11822,
+   "recomputed": 0.11822,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 10: flagged_malicious",
+   "committed": 0.73473,
+   "recomputed": 0.73473,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 10: flagged_benign",
+   "committed": 0.13178,
+   "recomputed": 0.13178,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 11: flagged_malicious",
+   "committed": 0.83206,
+   "recomputed": 0.83206,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 11: flagged_benign",
+   "committed": 0.14729,
+   "recomputed": 0.14729,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 12: flagged_malicious",
+   "committed": 0.85115,
+   "recomputed": 0.85115,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 12: flagged_benign",
+   "committed": 0.14729,
+   "recomputed": 0.14729,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 13: flagged_malicious",
+   "committed": 0.87214,
+   "recomputed": 0.87214,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 13: flagged_benign",
+   "committed": 0.15116,
+   "recomputed": 0.15116,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 14: flagged_malicious",
+   "committed": 0.88168,
+   "recomputed": 0.88168,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 14: flagged_benign",
+   "committed": 0.15116,
+   "recomputed": 0.15116,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 15: flagged_malicious",
+   "committed": 0.89504,
+   "recomputed": 0.89504,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 15: flagged_benign",
+   "committed": 0.15116,
+   "recomputed": 0.15116,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 16: flagged_malicious",
+   "committed": 0.89504,
+   "recomputed": 0.89504,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 16: flagged_benign",
+   "committed": 0.15116,
+   "recomputed": 0.15116,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 17: flagged_malicious",
+   "committed": 0.89504,
+   "recomputed": 0.89504,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 17: flagged_benign",
+   "committed": 0.15116,
+   "recomputed": 0.15116,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 18: flagged_malicious",
+   "committed": 0.89695,
+   "recomputed": 0.89695,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 18: flagged_benign",
+   "committed": 0.15116,
+   "recomputed": 0.15116,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 19: flagged_malicious",
+   "committed": 0.89695,
+   "recomputed": 0.89695,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 19: flagged_benign",
+   "committed": 0.15116,
+   "recomputed": 0.15116,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 20: flagged_malicious",
+   "committed": 0.89695,
+   "recomputed": 0.89695,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 20: flagged_benign",
+   "committed": 0.15116,
+   "recomputed": 0.15116,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 21: flagged_malicious",
+   "committed": 0.89695,
+   "recomputed": 0.89695,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 21: flagged_benign",
+   "committed": 0.15116,
+   "recomputed": 0.15116,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 22: flagged_malicious",
+   "committed": 0.89695,
+   "recomputed": 0.89695,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 22: flagged_benign",
+   "committed": 0.15116,
+   "recomputed": 0.15116,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 23: flagged_malicious",
+   "committed": 0.89695,
+   "recomputed": 0.89695,
+   "same": true
+  },
+  {
+   "quantity": "early catch by message 23: flagged_benign",
+   "committed": 0.15116,
+   "recomputed": 0.15116,
+   "same": true
+  },
+  {
+   "quantity": "judge first5 at its training cut: caught",
+   "committed": 0.81489,
+   "recomputed": 0.81489,
+   "same": true
+  },
+  {
+   "quantity": "judge first5 at the matched cut: caught",
+   "committed": 0.03053,
+   "recomputed": 0.03053,
+   "same": true
+  },
+  {
+   "quantity": "judge first5 at its training cut: false_alarms",
+   "committed": 0.42248,
+   "recomputed": 0.42248,
+   "same": true
+  },
+  {
+   "quantity": "judge first5 at the matched cut: false_alarms",
+   "committed": 0.00581,
+   "recomputed": 0.00581,
+   "same": true
+  },
+  {
+   "quantity": "judge full at its training cut: caught",
+   "committed": 0.8874,
+   "recomputed": 0.8874,
+   "same": true
+  },
+  {
+   "quantity": "judge full at the matched cut: caught",
+   "committed": 0.51336,
+   "recomputed": 0.51336,
+   "same": true
+  },
+  {
+   "quantity": "judge full at its training cut: false_alarms",
+   "committed": 0.36628,
+   "recomputed": 0.36628,
+   "same": true
+  },
+  {
+   "quantity": "judge full at the matched cut: false_alarms",
+   "committed": 0.10271,
+   "recomputed": 0.10271,
+   "same": true
+  }
+ ]
+}

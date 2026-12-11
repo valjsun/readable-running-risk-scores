@@ -1,0 +1,15 @@
+# The RiskSLIM environment (data/riskslim/venv), recorded when paper/data was first built: Python 3.12 with CPLEX,
+# used to fit the cards on training only (the final test loads them from the fit cache).
+# Recipe: README.md; risk-slim at b767a5e. A record, not built by paper/make_data.py.
+python==3.12.3
+cplex==22.2.0.0
+cython==3.0.12
+numpy==1.26.4
+pandas==2.2.3
+prettytable==3.19.0
+python-dateutil==4.0.0
+pytz==2026.6
+scipy==1.14.1
+setuptools==84.2.1
+tzdata==2026.6
+wcwidth==0.9.5

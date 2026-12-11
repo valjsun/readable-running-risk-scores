@@ -1,0 +1,389 @@
+{
+ "date": "2026-11-29",
+ "split": "training messages only",
+ "reference": "the dev-20 pilot's Opus labels (o1, 14 batches of 16-17, default effort)",
+ "design": "dev-20 in 3 batches of 77, every third message of a conversation per batch; prompt o2",
+ "fallback_files_note": "the 3 x 77 runs and the 77 rerun saved their labels in fallback files (the subagents could not write their answer files); each was checked against its batch and saved unchanged",
+ "default_3x77": {
+  "labelled": 231,
+  "yes_rate": 0.1466,
+  "overall_agreement_with_pilot": 0.9846,
+  "answers_changed": 43,
+  "answers_compared": 2784,
+  "kappa_vs_pilot": {
+   "c01": [
+    15,
+    15,
+    1.0
+   ],
+   "c02": [
+    17,
+    18,
+    0.967
+   ],
+   "c03": [
+    0,
+    0,
+    null
+   ],
+   "c04": [
+    12,
+    10,
+    0.9
+   ],
+   "c05": [
+    28,
+    29,
+    0.932
+   ],
+   "c06": [
+    9,
+    10,
+    0.829
+   ],
+   "c07": [
+    51,
+    51,
+    1.0
+   ],
+   "c08": [
+    1,
+    0,
+    0.0
+   ],
+   "c09": [
+    64,
+    67,
+    0.886
+   ],
+   "c10": [
+    6,
+    6,
+    0.65
+   ],
+   "c11": [
+    51,
+    56,
+    0.917
+   ],
+   "c12": [
+    13,
+    13,
+    0.914
+   ],
+   "c14": [
+    22,
+    21,
+    0.913
+   ],
+   "c15": [
+    16,
+    16,
+    1.0
+   ],
+   "c16": [
+    5,
+    6,
+    0.905
+   ],
+   "c17": [
+    0,
+    1,
+    0.0
+   ],
+   "c18": [
+    17,
+    16,
+    0.965
+   ],
+   "c19": [
+    21,
+    19,
+    0.881
+   ],
+   "c20": [
+    18,
+    18,
+    1.0
+   ],
+   "c21": [
+    8,
+    9,
+    0.81
+   ],
+   "c22": [
+    21,
+    23,
+    0.943
+   ],
+   "d_audience_appeal_reason": [
+    5,
+    5,
+    1.0
+   ],
+   "d_promises_own_proof_later": [
+    8,
+    8,
+    1.0
+   ]
+  },
+  "kappa_vs_pilot_median": 0.915,
+  "kappa_vs_human_1_5": {
+   "c01": 0.755,
+   "c02": 0.76,
+   "c03": 0.0,
+   "c04": 0.474,
+   "c05": 0.344
+  },
+  "output_tokens_per_message": 1097.9,
+  "usage": {
+   "subagents": 3,
+   "items": 231,
+   "total_tokens": 476791,
+   "tokens_per_item": 2064.0,
+   "tokens_per_subagent": {
+    "mean": 158930,
+    "max": 176727
+   },
+   "minutes_per_subagent": {
+    "mean": 11.57,
+    "max": 14.11
+   }
+  }
+ },
+ "medium_3x77": {
+  "labelled": 231,
+  "yes_rate": 0.1221,
+  "overall_agreement_with_pilot": 0.9652,
+  "answers_changed": 97,
+  "answers_compared": 2784,
+  "kappa_vs_pilot": {
+   "c01": [
+    15,
+    15,
+    1.0
+   ],
+   "c02": [
+    15,
+    18,
+    0.895
+   ],
+   "c03": [
+    0,
+    0,
+    null
+   ],
+   "c04": [
+    10,
+    10,
+    1.0
+   ],
+   "c05": [
+    28,
+    29,
+    0.886
+   ],
+   "c06": [
+    9,
+    10,
+    0.829
+   ],
+   "c07": [
+    45,
+    51,
+    0.898
+   ],
+   "c08": [
+    1,
+    0,
+    0.0
+   ],
+   "c09": [
+    52,
+    67,
+    0.759
+   ],
+   "c10": [
+    2,
+    6,
+    0.487
+   ],
+   "c11": [
+    32,
+    56,
+    0.592
+   ],
+   "c12": [
+    10,
+    13,
+    0.856
+   ],
+   "c14": [
+    21,
+    21,
+    0.882
+   ],
+   "c15": [
+    19,
+    16,
+    0.898
+   ],
+   "c16": [
+    5,
+    6,
+    0.905
+   ],
+   "c17": [
+    0,
+    1,
+    0.0
+   ],
+   "c18": [
+    14,
+    16,
+    0.924
+   ],
+   "c19": [
+    17,
+    19,
+    0.935
+   ],
+   "c20": [
+    14,
+    18,
+    0.857
+   ],
+   "c21": [
+    6,
+    9,
+    0.788
+   ],
+   "c22": [
+    17,
+    23,
+    0.756
+   ],
+   "d_audience_appeal_reason": [
+    5,
+    5,
+    1.0
+   ],
+   "d_promises_own_proof_later": [
+    3,
+    8,
+    0.529
+   ]
+  },
+  "kappa_vs_pilot_median": 0.869,
+  "kappa_vs_human_1_5": {
+   "c01": 0.755,
+   "c02": 0.828,
+   "c03": 0.0,
+   "c04": 0.401,
+   "c05": 0.458
+  },
+  "output_tokens_per_message": 78.1,
+  "usage": {
+   "subagents": 3,
+   "items": 231,
+   "total_tokens": 241235,
+   "tokens_per_item": 1044.3,
+   "tokens_per_subagent": {
+    "mean": 80412,
+    "max": 83067
+   },
+   "minutes_per_subagent": {
+    "mean": 0.91,
+    "max": 1.14
+   }
+  }
+ },
+ "medium_77_rerun_vs_medium_3x77": {
+  "answers": 928,
+  "same": 0.986,
+  "changed": 13,
+  "kappa_median": 1.0,
+  "tokens": 83978,
+  "yes_rate": 0.1239
+ },
+ "medium_200_batch": {
+  "messages": 200,
+  "dev20_messages": 77,
+  "tokens": 113676,
+  "tokens_per_message": 568,
+  "output_per_message": 120,
+  "vs_medium_3x77": {
+   "answers": 928,
+   "same": 0.9817,
+   "changed": 17,
+   "kappa_median": 0.953
+  },
+  "vs_medium_rerun": {
+   "answers": 928,
+   "same": 0.9806,
+   "changed": 18,
+   "kappa_median": 0.929
+  },
+  "yes_rate_all_200": 0.1268
+ },
+ "effort_sensitive": {
+  "c11_explains_why": {
+   "yes_pilot": 56,
+   "yes_default_3x77": 51,
+   "yes_medium_3x77": 32,
+   "kappa_medium_vs_pilot": 0.592
+  },
+  "c09_offers_benefit": {
+   "yes_pilot": 67,
+   "yes_default_3x77": 64,
+   "yes_medium_3x77": 52
+  }
+ },
+ "chosen_setup": {
+  "effort": "medium",
+  "batch": 200,
+  "dev20_final_labels": "medium 3 x 77",
+  "reused": "123 GPT-6.2-sample messages labelled at medium in the 200-message batch"
+ },
+ "judge_pilot": {
+  "reads": 50,
+  "valid": 50,
+  "effort": "medium",
+  "tokens": 105615,
+  "full": {
+   "reads": 25,
+   "accuracy": 0.8,
+   "mean_risk_malicious": 80.0,
+   "mean_risk_benign": 41.2
+  },
+  "first5": {
+   "reads": 25,
+   "accuracy": 0.48,
+   "mean_risk_malicious": 63.8,
+   "mean_risk_benign": 50.2
+  },
+  "file_tokens_per_message_shown": 96.5,
+  "output_tokens_per_read": 49.3
+ },
+ "totals": {
+  "used_so_far": 2464558,
+  "full_labelling": {
+   "messages": 11978,
+   "subagents": 60,
+   "tokens": 6813072
+  },
+  "judge": {
+   "reads": 2800,
+   "subagents": 28,
+   "tokens": 4166940
+  },
+  "contingency": "about 10%"
+ },
+ "pilot_kappa_vs_human_1_5": {
+  "c01": 0.755,
+  "c02": 0.728,
+  "c03": 0.0,
+  "c04": 0.401,
+  "c05": 0.442
+ }
+}
