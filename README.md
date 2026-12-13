@@ -1,6 +1,6 @@
 # Readable running risk scores
 
-Code and results for the course paper *Readable running risk scores* (Valerie, DSC 291, 2026). Paper: *[link to be added]*.
+Code and results for the course paper *Readable running risk scores* (Valerie J. Sun, DSC 291, UC San Diego, 2026).
 
 **The method.** The task is detection: is a multi-turn pattern, here chat-based social engineering, present in the conversation so far? A language-model reader reads each message once and answers a few yes/no questions about concepts that can be checked in that message alone (does it ask for identity details, push for speed, try to move the conversation somewhere private, …). Memory features summarize how those answers accumulate over the conversation (seen so far, seen at least twice, how many kinds of information were requested). A sparse integer points card, a FasterRisk shortlist refined by RiskSLIM under sign limits, turns them into a calibrated risk, and the reader's probabilities are carried into the risk by Monte Carlo draws. The alarm is the running risk's first crossing of a threshold chosen on training data (with the final card's positive points, the risk only climbs). The testbed is SEConvo; the final card has seven lines and is compared once, on the 360 test conversations, with full-transcript LLM reads and unreadable baselines, under pass bars fixed before any test score.
 
@@ -10,7 +10,7 @@ Code and results for the course paper *Readable running risk scores* (Valerie, D
 |---|---|
 | `pipeline/` | The pipeline, the baselines, the references and the exploratory checks; each module's docstring says what it does |
 | `pipeline/seconvo/` | SEConvo download, parsing, train/test split, keyword flags and human annotations |
-| `paper/` | `make_data.py` (every paper number, from the committed results), `cusum_explore.py` (the CUSUM-style check), `worked_example.py` (Figure 1) and `data/` (the numbers, with their provenance) |
+| `paper/` | `make_data.py` (the paper's tables and numbers, from the committed results), `cusum_explore.py` (the CUSUM-style check) and `data/` (the numbers, with their provenance) |
 | `results/` | One folder per pipeline step: aggregate `metrics.json`, points tables and a short README |
 | `docs/preregistration.md` | A frozen copy of the test procedure and the five pass bars, as committed before any test score |
 | `tests/` | Unit tests on hand-made toy conversations; tests that need data or RiskSLIM skip without them |
@@ -56,37 +56,38 @@ python -m pipeline.seconvo.flags      # keyword flags for concepts 1-15
 python -m pipeline.prepare            # folds, keyword and human-annotation label tables
 ```
 
-The test set is `annotated_test.json` (191 malicious, 169 benign). The training set is every other file minus near-duplicates of test conversations: 1,040 conversations. Only `pipeline/final_test.py` may load the test set.
+The test set is `annotated_test.json` (191 malicious, 169 benign). The training set is every other file minus near-duplicates of test conversations: 1,040 conversations. Only `pipeline/final_test.py` may load the test labels.
 
 ## Reproducing the paper
 
-### 1. Rebuild every paper number from the committed results (no data, no API calls, no GPU)
+### 1. Rebuild the paper's numbers from the committed results (no data, no API calls, no GPU)
 
 ```bash
 python paper/make_data.py --check
 ```
 
-This reads the committed `results/` and `paper/data/*.json`, rebuilds every CSV in `paper/data/` with the source file, commit and key of every number (`paper/data/numbers.csv`), and fails if any file would change. Without `--check` it rewrites the folder. See `paper/data/README.md`.
+This reads the committed `results/` and `paper/data/*.json`, rebuilds every CSV in `paper/data/` with the source file, commit and key of every number (`paper/data/numbers.csv`), and fails if any file would change. Without `--check` it rewrites the folder. See `paper/data/README.md`. Run it in a full clone (`git clone` without `--depth`), since each number cites the commit of its source file. A few numbers are read straight from committed results files instead: Appendix B's agreement figures (`results/pipeline-labels/`), Table 4 (`results/pipeline-memory/metrics.json`), Appendix F (`results/scenario-check/metrics.json`) and the review-band counts in Section 5.2 (`card/review_curve` in `results/pipeline-final/metrics.json`).
 
 | Paper | Command | Output |
 |---|---|---|
 | Table 1: test results, every model on the 360 test conversations with paired intervals | `python paper/make_data.py` | `paper/data/table1.csv` (from `results/pipeline-final/metrics.json` and `paper/data/paired_rates.json`) |
 | Table 2: the card (lines, points, settings, risk at each total) | `python paper/make_data.py` | `paper/data/final_card.csv`, `final_card_settings.csv`, `final_card_risk_table.csv` |
-| Figure 1: the worked example | `python paper/worked_example.py --send` (reader calls, under $0.01) | `paper/data/worked_example.csv`, `worked_example.json` |
-| Appendix A: the pre-registered criteria and their results | `python paper/make_data.py` | `paper/data/bars_d362a0a.md` (cut from `docs/preregistration.md`), `bars_results.csv` |
+| Appendix D: the pre-registered criteria and their results | `python paper/make_data.py` | `paper/data/bars_d362a0a.md` (cut from `docs/preregistration.md`), `bars_results.csv` |
 | Table 3 (appendix): the 25 runs, on training and test | `python paper/make_data.py` | `paper/data/ablations.csv` |
-| Table 4 (appendix): the harmless-message test | `python paper/make_data.py` | `paper/data/exploratory_cusum.csv`, the `still_flagged_*` columns (the share of attacks still flagged with 0 to 5 harmless messages inserted after each flagged one) |
+| Table 4 (appendix): the harmless-message test | read from the committed results | `results/pipeline-memory/metrics.json`, `runs/*/dilution` (the share of attacks still flagged with 0 to 5 harmless messages inserted after each flagged one; the table's last column is the mean over 1 to 5) |
 | Text: early catch by message number | `python paper/make_data.py` | `paper/data/early_catch.csv` |
 | Text: costs per conversation | `python paper/make_data.py` | `paper/data/costs.csv` |
 | Text: numbers added after the test (malicious-class F1, Brier) | `python paper/make_data.py` | `paper/data/added_after_test.csv` |
 | Text: post hoc looks after the test (ambiguity levels, human vs intended labels, missed clear attacks) | `python paper/make_data.py` | `paper/data/exploratory_ambiguity.csv`, `exploratory_training_labels.csv`, `exploratory_missed.csv` |
 | Text: the CUSUM-style score (exploratory, training only) | `python paper/make_data.py` | `paper/data/exploratory_cusum.csv`, `exploratory_cusum_by_k.csv`, `exploratory_cusum_curve.csv` |
-| Text: the scenario left out of training (exploratory, training only) | `python -m pipeline.scenario_check report` | `results/scenario-check/metrics.json` (needs the step 2 caches; see its README) |
+| Text: the scenario left out of training (exploratory, training only) | read from the committed results | `results/scenario-check/metrics.json` (rerunning it needs the step 2 caches; see its README) |
 | Concepts and question wordings; seeds, settings, commits, package versions | `python paper/make_data.py` | `paper/data/concepts.csv`, `reproducibility.csv` |
+
+Figure 1 illustrates the monitor on a conversation invented for the paper; the script that drew it is not part of this release.
 
 ### 2. Rerun end to end
 
-Each step caches to the git-ignored `data/` and resumes after a stop; nothing is asked or solved twice. Every step that costs money is a dry run that prints its plan and cost estimate unless given `--send`, and checks a budget cap before each call. The costs below are what the original runs spent (`results/pipeline-labels/README.md`, `paper/data/costs.csv`).
+Each step caches to the git-ignored `data/` and resumes after a stop; nothing is asked or solved twice. Every API step that costs money is a dry run that prints its plan and cost estimate unless given `--send`, and checks a budget cap before each call. The GPU steps have no such gate: `python -m pipeline.qwen_pod create` starts a paid RunPod pod at once and `qwen_reference run` starts sending right away, so only the watchdog (`qwen_pod watchdog`) stops the pod. The costs below are what the original runs spent (`results/pipeline-labels/README.md`, `paper/data/costs.csv`).
 
 | Step | Commands | Needs | Cost in the original run |
 |---|---|---|---|
@@ -101,7 +102,6 @@ Each step caches to the git-ignored `data/` and resumes after a stop; nothing is
 | The final test, once | `python -m pipeline.final_test score --frozen results/pipeline-final/frozen.json --i-have-approval` | everything above; a clean git tree | free |
 | Post hoc and paper data | `python -m pipeline.final_test explore / explore-missed / added-after-test / paired-rates --post-hoc`; `python paper/cusum_explore.py`; `python paper/make_data.py` | the saved test inputs | free |
 | Unseen-scenario check | `python -m pipeline.scenario_check check bow`; `... check card --jobs 3`; `... report --write` | the RiskSLIM environment | free; the card's 14 fits take 8–21 minutes each (3.7 hours in all), three at a time |
-| Worked example (Figure 1) | `python paper/worked_example.py --send` | `OPENAI_API_KEY` | under $0.01 |
 
 The full sequence of commands for the labels is in `results/pipeline-labels/README.md`, and each results README ends with its own rerun commands. The `--*-approved` and `--i-have-approval` flags are deliberate confirmations for steps that touch the test set or cost money.
 
@@ -127,6 +127,6 @@ The tests use hand-made toy conversations and touch no network: the API clients 
 
 ## License and data
 
-The code is released under the MIT License (`LICENSE`). SEConvo is CC-BY-4.0 and belongs to its authors (arXiv:2406.12263); it is downloaded at run time and not redistributed. No dataset text appears in this repository. RiskSLIM and FasterRisk are used as published.
+The code is released under the MIT License (`LICENSE`). SEConvo is CC-BY-4.0 and belongs to its authors (arXiv:2406.12263); it is downloaded at run time and not redistributed. No dataset text appears in this repository. RiskSLIM is used as published. FasterRisk is used with the one patch described under Setup, and its BSD-3-Clause notice is in `THIRD_PARTY_NOTICES.md`.
 
 The full development repository, with the pilots and the complete commit history, is available on request.

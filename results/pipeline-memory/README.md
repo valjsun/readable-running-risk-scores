@@ -14,7 +14,7 @@ Training conversations only; decision rules written down before any run. Aggrega
 | **1** | **So far + ladder and breadth** | 7 | **0.875** | 0.935 | 0.101 | 0.039 | 0.897 / 0.887 | **Yes, the winner** |
 | 2 | Design + position features | 7 | 0.865 | 0.936 | 0.102 | 0.028 | 0.857 / 0.771 | No: gain 0.009, dilution fails |
 | 3 | Two-lane (rare concepts so far only, common ones windows only) | 7 | 0.802 | 0.875 | 0.143 | 0.023 | 0.964 / 0.947 | No: gain −0.055 |
-| 4 | Design + pattern features | 7 | 0.854 | 0.930 | 0.107 | 0.033 | 0.865 / 0.799 | No: gain −0.003, dilution fails |
+| 4 | Design + pattern features | 7 | 0.854 | 0.930 | 0.107 | 0.033 | 0.865 / 0.798 | No: gain −0.003, dilution fails |
 
 - **The dilution test** inserts k quiet messages after every flagged message except the last, and counts the share of malicious conversations still flagged. Every k from 1 to 5 is in `metrics.json`.
 - **Paired bootstrap intervals for macro F1 against the design:** run 2 +0.009 (−0.011 to +0.028); run 3 −0.055 (−0.082 to −0.028); run 4 −0.003 (−0.020 to +0.015).

@@ -14,7 +14,7 @@ Training conversations only, out of fold, with part 5's design and its cached ca
 |---|---|---|---|---|---|---|
 | Design: first crossing, abstain in the 10% band | 0.873 | 89.7% | 15.1% | 7 | 10% | 0.896 |
 | 1: no abstention | 0.873 | 89.7% | 15.1% | 7 | — | — |
-| 2: two messages in a row above the threshold | 0.864 | 86.6% | 14.0% | 8 | — | — |
+| 2: two messages in a row above the threshold | 0.863 | 86.6% | 14.0% | 8 | — | — |
 
 Abstaining changes no flag, only which conversations are handed on. The 10% band is a width of 0.11 around the threshold, on the highest risk so far.
 

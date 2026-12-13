@@ -1,6 +1,6 @@
 # Paper data
 
-Every number the paper uses, read from the committed results files, with the file and commit each one came from. `paper/make_data.py` builds this folder. It runs nothing on the test set and calls no reader or model. Aggregates, feature names and points only: no conversation text from the data. This README holds no results of its own; every number is in a CSV with its source.
+The paper's tables and most of its numbers, read from the committed results files, with the file and commit each one came from. `paper/make_data.py` builds this folder. It runs nothing on the test set and calls no reader or model. Aggregates, feature names and points only: no conversation text from the data. This README holds no results of its own; every number is in a CSV with its source.
 
 ## Rebuilding
 
@@ -48,11 +48,10 @@ Four kinds of file here are not written by `make_data.py`; it only reads them:
 | 4 (text) | `costs.csv` | Tokens and dollars per conversation for each reader and judge setting, with the list prices and their dates. |
 | 5 (Table 3) | `ablations.csv` | Each part's runs: what changes, whether it was chosen on training, the training (out-of-fold) numbers, and the test numbers saved by the final test. |
 | 6 (text) | `exploratory_ambiguity.csv`, `exploratory_training_labels.csv`, `exploratory_missed.csv` | The post hoc looks from Dec 2 (after the test): by the annotators' ambiguity rating, human versus intended labels on training, and the clear attacks the card missed. |
-| 7 (Appendix A) | `bars_d362a0a.md` | The five pass bars word for word as committed in d362a0a, then bar 1's clarification from b6d971a (development repository). `make_data.py` cuts both from `docs/preregistration.md` and checks their SHA-256 against the committed originals. |
-| 7 (Appendix A) | `bars_results.csv` | Each bar's rule, test value, interval and result. |
+| 7 (Appendix D) | `bars_d362a0a.md` | The five pass bars word for word as committed in d362a0a, then bar 1's clarification from b6d971a (development repository). `make_data.py` cuts both from `docs/preregistration.md` and checks their SHA-256 against the committed originals. |
+| 7 (Appendix D) | `bars_results.csv` | Each bar's rule, test value, interval and result. |
 | 8 | `concepts.csv` | All 23 questions and concept 13's rule: frozen wording, sign, set, and the 9 concepts the card reads. |
 | 9 (text) | `added_after_test.csv`, `added_after_test.json` | Malicious-class F1 for every row, and Brier and AUROC for the card and the judge. Every row is labelled "added after the test" (see below). |
-| 10 (Figure 1) | `worked_example.csv`, `worked_example.json` | The worked example for Figure 1: a conversation invented for the paper (not from the data), read by the final reader and scored by the final card. Per message: the probability and yes/no flag of each of the card's 9 concepts, the card's lines, points and risk on the yes/no labels, the running risk (1,000 draws, seed 0) with its Monte Carlo standard error, and the alarm. Written by `python paper/worked_example.py --send`: one reader call per message, plus one call per rewording for each message with a borderline answer, under $0.01 in all; without `--send` it reads the cached answers and makes no call. |
 | 11 | `reproducibility.csv`, `environment_pipeline.txt`, `environment_riskslim.txt` | The final test's command, commits, seeds and settings, and every package version in both environments. |
 | 12 (Table 4; text) | `exploratory_cusum.csv`, `exploratory_cusum_by_k.csv`, `exploratory_cusum_curve.csv`, `exploratory_cusum.json` | Exploratory, training folds only: a CUSUM-style card next to the card's and the latest-message card's out-of-fold numbers, with the dilution test, every allowance k tried, and the share flagged by each message number (see below). |
 | all | `numbers.csv` | Provenance of every number in the CSVs above. |
